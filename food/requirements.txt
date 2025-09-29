@@ -1,0 +1,7 @@
+# requirements.txt
+Django==5.0.3
+twilio==8.5.0
+google-generativeai==0.4.0
+python-dotenv==1.0.1
+gunicorn==21.2.0
+reportlab

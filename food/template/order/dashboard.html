@@ -1,0 +1,142 @@
+{% extends 'order/home.html' %}
+{% load static %}
+{% block head %}
+<style>
+    .stat-card {
+        border-radius: 12px;
+        padding: 20px;
+        color: white;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        transition: transform 0.2s;
+    }
+    .stat-card:hover {
+        transform: translateY(-3px);
+    }
+
+    /* Sleek, muted professional tones */
+    .bg-deep-blue { background: #1e3a8a; }    /* navy blue */
+    .bg-steel { background: #374151; }        /* dark gray */
+    .bg-emerald { background: #10b981; }      /* classy green */
+    .bg-slate { background: #64748b; }        /* cool slate blue-gray */
+
+    .card-header {
+        font-weight: 600;
+        font-size: 1rem;
+    }
+</style>
+{% endblock %}
+
+{% block main %}
+<div class="container py-4">
+
+    <h1 class="mb-4 text-center fw-bold text-dark">📊 Dashboard Overview</h1>
+
+    <!-- Stat Cards -->
+    <div class="row g-3 mb-4">
+        <div class="col-md-3">
+            <div class="stat-card bg-deep-blue text-center">
+                <h4>Total Orders</h4>
+                <h2>{{ total_orders }}</h2>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="stat-card bg-steel text-center">
+                <h4>Total Vendors</h4>
+                <h2>{{ total_vendors }}</h2>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="stat-card bg-emerald text-center">
+                <h4>Total Hotels</h4>
+                <h2>{{ total_hotels }}</h2>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="stat-card bg-slate text-center">
+                <h4>Items Ordered</h4>
+                <h2>{{ total_items_ordered }}</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Charts -->
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-header bg-deep-blue text-white">Orders Per Month 📅</div>
+                <div class="card-body"><canvas id="ordersChart"></canvas></div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-header bg-steel text-white">Top 5 Ordered Food Items 🍲</div>
+                <div class="card-body"><canvas id="itemsChart"></canvas></div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-header bg-steel text-white">Order Status Distribution 🥡</div>
+                <div class="card-body"><canvas id="statusChart"></canvas></div>
+            </div>
+        </div>
+        
+        
+    </div>
+</div>
+
+<!-- Chart.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    const ordersCtx = document.getElementById('ordersChart').getContext('2d');
+    const statusCtx = document.getElementById('statusChart').getContext('2d');
+    const itemsCtx = document.getElementById('itemsChart').getContext('2d');
+
+    new Chart(ordersCtx, {
+        type: 'bar',
+        data: {
+            labels: {{ orders_month_labels|safe }},
+            datasets: [{
+                label: 'Orders',
+                data: {{ orders_month_data|safe }},
+                backgroundColor: '#1e3a8a'
+            }]
+        },
+    });
+
+    new Chart(statusCtx, {
+        type: 'pie',
+        data: {
+            labels: {{ status_labels|safe }},
+            datasets: [{
+                data: {{ status_data|safe }},
+                backgroundColor: ['#1e3a8a', '#10b981', '#374151', '#64748b', '#facc15', '#ef4444']
+            }]
+        },
+    });
+
+    new Chart(itemsCtx, {
+    type: 'bar',
+    data: {
+        labels: {{ item_labels|safe }},
+        datasets: [{
+            label: 'Quantity Ordered',
+            data: {{ item_data|safe }},
+            backgroundColor: ['#28a745', '#34c759', '#2ecc71', '#1abc9c', '#16a085']
+
+        }]
+    },
+    options: {
+        indexAxis: 'y',  // 💥 Horizontal bars
+        responsive: true,
+        plugins: {
+            legend: { display: false },
+            title: {
+                display: false
+            }
+        }
+    }
+});
+
+</script>
+
+{% endblock %}

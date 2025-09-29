@@ -1,0 +1,2274 @@
+INFO 2025-04-28 23:06:02,264 autoreload Watching for file changes with StatReloader
+ERROR 2025-04-28 23:06:05,072 log Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 423, in execute
+    return Database.Cursor.execute(self, query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: order_order
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 47, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 45, in dashboard
+    return render(request, 'order/dashboard.html', {'orders': orders})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 170, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 162, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 938, in render
+    bit = node.render_annotated(context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 905, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\defaulttags.py", line 171, in render
+    len_values = len(values)
+                 ^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 262, in __len__
+    self._fetch_all()
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1175, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 98, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 66, in execute
+    return self._execute_with_wrappers(sql, params, many=False, executor=self._execute)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 75, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 79, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 423, in execute
+    return Database.Cursor.execute(self, query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: order_order
+ERROR 2025-04-28 23:06:05,078 basehttp "GET / HTTP/1.1" 500 170431
+WARNING 2025-04-28 23:06:05,665 log Not Found: /favicon.ico
+WARNING 2025-04-28 23:06:05,666 basehttp "GET /favicon.ico HTTP/1.1" 404 2845
+INFO 2025-04-28 23:07:10,883 autoreload Watching for file changes with StatReloader
+INFO 2025-04-28 23:07:13,612 basehttp "GET / HTTP/1.1" 200 1335
+INFO 2025-04-28 23:07:49,699 basehttp "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-04-28 23:07:49,720 basehttp "GET /admin/login/?next=/admin/ HTTP/1.1" 200 2214
+WARNING 2025-04-28 23:07:50,525 log Method Not Allowed (GET): /webhook/twilio/
+WARNING 2025-04-28 23:07:50,525 basehttp "GET /webhook/twilio/ HTTP/1.1" 405 0
+WARNING 2025-04-28 23:07:52,530 log Method Not Allowed (GET): /webhook/twilio/
+WARNING 2025-04-28 23:07:52,533 basehttp "GET /webhook/twilio/ HTTP/1.1" 405 0
+WARNING 2025-04-28 23:07:53,855 log Method Not Allowed (GET): /webhook/twilio/
+WARNING 2025-04-28 23:07:53,857 basehttp "GET /webhook/twilio/ HTTP/1.1" 405 0
+INFO 2025-04-29 14:53:44,861 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 14:54:22,874 basehttp "GET / HTTP/1.1" 200 1335
+WARNING 2025-04-29 14:54:23,204 log Not Found: /favicon.ico
+WARNING 2025-04-29 14:54:23,204 basehttp "GET /favicon.ico HTTP/1.1" 404 3028
+INFO 2025-04-29 14:54:26,238 basehttp "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-04-29 14:54:26,262 basehttp "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4158
+INFO 2025-04-29 14:54:26,367 basehttp "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2025-04-29 14:54:26,367 basehttp "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2682
+INFO 2025-04-29 14:54:26,367 basehttp "GET /static/admin/css/base.css HTTP/1.1" 200 21544
+INFO 2025-04-29 14:54:26,375 basehttp "GET /static/admin/css/login.css HTTP/1.1" 200 958
+INFO 2025-04-29 14:54:26,375 basehttp "GET /static/admin/js/theme.js HTTP/1.1" 200 1943
+INFO 2025-04-29 14:54:26,375 basehttp "GET /static/admin/css/responsive.css HTTP/1.1" 200 17905
+INFO 2025-04-29 14:54:26,383 basehttp "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+WARNING 2025-04-29 14:54:30,235 log Not Found: /test_whatsapp
+WARNING 2025-04-29 14:54:30,235 basehttp "GET /test_whatsapp HTTP/1.1" 404 3034
+INFO 2025-04-29 14:54:44,076 basehttp "GET /test-whatsapp/ HTTP/1.1" 200 2187
+INFO 2025-04-29 14:55:46,627 basehttp "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-04-29 14:55:46,632 basehttp "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4158
+INFO 2025-04-29 14:55:53,282 basehttp "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2025-04-29 14:55:53,290 basehttp "GET /admin/ HTTP/1.1" 200 7858
+INFO 2025-04-29 14:55:53,322 basehttp "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2025-04-29 14:55:53,322 basehttp "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2025-04-29 14:55:53,322 basehttp "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2025-04-29 14:55:59,853 basehttp "GET /admin/order/vendor/ HTTP/1.1" 200 8902
+INFO 2025-04-29 14:55:59,877 basehttp "GET /static/admin/css/changelists.css HTTP/1.1" 200 6811
+INFO 2025-04-29 14:55:59,877 basehttp "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9042
+INFO 2025-04-29 14:55:59,877 basehttp "GET /static/admin/js/actions.js HTTP/1.1" 200 8067
+INFO 2025-04-29 14:55:59,877 basehttp "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2025-04-29 14:55:59,877 basehttp "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2025-04-29 14:55:59,877 basehttp "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2025-04-29 14:55:59,885 basehttp "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2025-04-29 14:55:59,885 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 14:55:59,885 basehttp "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2025-04-29 14:55:59,885 basehttp "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2025-04-29 14:55:59,885 basehttp "GET /static/admin/img/search.svg HTTP/1.1" 200 458
+INFO 2025-04-29 14:55:59,893 basehttp "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2025-04-29 14:55:59,909 basehttp "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+INFO 2025-04-29 14:56:00,826 basehttp "GET /admin/order/vendor/ HTTP/1.1" 200 8902
+INFO 2025-04-29 14:56:00,842 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 14:56:02,678 basehttp "GET /admin/order/vendor/add/ HTTP/1.1" 200 11213
+INFO 2025-04-29 14:56:02,694 basehttp "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2025-04-29 14:56:02,694 basehttp "GET /static/admin/css/forms.css HTTP/1.1" 200 9090
+INFO 2025-04-29 14:56:02,694 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 14:56:02,694 basehttp "GET /static/admin/css/widgets.css HTTP/1.1" 200 11800
+INFO 2025-04-29 14:56:02,694 basehttp "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2025-04-29 14:56:21,559 basehttp "POST /admin/order/vendor/add/ HTTP/1.1" 302 0
+INFO 2025-04-29 14:56:21,575 basehttp "GET /admin/order/vendor/ HTTP/1.1" 200 10986
+INFO 2025-04-29 14:56:21,591 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 14:56:21,607 basehttp "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+INFO 2025-04-29 14:56:25,386 basehttp "GET /admin/order/vendor/add/ HTTP/1.1" 200 11213
+INFO 2025-04-29 14:56:25,807 basehttp "GET /admin/order/vendor/ HTTP/1.1" 200 10776
+INFO 2025-04-29 14:56:26,250 basehttp "GET /admin/ HTTP/1.1" 200 8247
+INFO 2025-04-29 14:56:29,141 basehttp "GET /test-whatsapp/ HTTP/1.1" 200 2320
+ERROR 2025-04-29 14:56:35,755 order_service Error processing WhatsApp message: NOT NULL constraint failed: order_orderitem.hotel_id
+INFO 2025-04-29 14:56:35,755 basehttp "POST /test-whatsapp/ HTTP/1.1" 200 2527
+INFO 2025-04-29 14:57:39,361 basehttp "GET /admin/ HTTP/1.1" 200 8247
+INFO 2025-04-29 14:57:43,487 basehttp "GET /admin/order/order/ HTTP/1.1" 200 11207
+INFO 2025-04-29 14:57:43,503 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 14:57:43,527 basehttp "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+INFO 2025-04-29 14:57:44,981 basehttp "GET /admin/order/orderitem/ HTTP/1.1" 200 8928
+INFO 2025-04-29 14:57:45,005 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 14:57:46,354 basehttp "GET /admin/order/hotel/ HTTP/1.1" 200 8895
+INFO 2025-04-29 14:57:46,394 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 14:57:47,198 basehttp "GET /admin/order/fooditem/ HTTP/1.1" 200 8921
+INFO 2025-04-29 14:57:47,238 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 14:57:48,305 basehttp "GET /admin/order/order/ HTTP/1.1" 200 11207
+INFO 2025-04-29 14:57:48,329 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+ERROR 2025-04-29 14:58:00,809 order_service Error processing WhatsApp message: NOT NULL constraint failed: order_orderitem.hotel_id
+INFO 2025-04-29 14:58:00,815 basehttp "POST /test-whatsapp/ HTTP/1.1" 200 2527
+INFO 2025-04-29 15:02:27,827 autoreload D:\github\whatsapp-food-ordering-system\food\order\services\order_service.py changed, reloading.
+INFO 2025-04-29 15:02:30,422 autoreload Watching for file changes with StatReloader
+ERROR 2025-04-29 15:02:38,836 order_service No default hotel found in the database. Please create at least one hotel.
+ERROR 2025-04-29 15:02:38,836 order_service Error processing WhatsApp message: No hotels available in the system
+INFO 2025-04-29 15:02:38,851 basehttp "POST /test-whatsapp/ HTTP/1.1" 200 2527
+ERROR 2025-04-29 15:02:46,059 order_service No default hotel found in the database. Please create at least one hotel.
+ERROR 2025-04-29 15:02:46,062 order_service Error processing WhatsApp message: No hotels available in the system
+INFO 2025-04-29 15:02:46,062 basehttp "POST /test-whatsapp/ HTTP/1.1" 200 2527
+INFO 2025-04-29 15:05:32,627 basehttp "GET /admin/ HTTP/1.1" 200 8247
+INFO 2025-04-29 15:05:34,634 basehttp "GET /admin/order/hotel/ HTTP/1.1" 200 8895
+INFO 2025-04-29 15:05:34,666 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 15:05:35,897 basehttp "GET /admin/order/hotel/add/ HTTP/1.1" 200 10633
+INFO 2025-04-29 15:05:35,945 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 15:05:49,147 basehttp "POST /admin/order/hotel/add/ HTTP/1.1" 302 0
+INFO 2025-04-29 15:05:49,171 basehttp "GET /admin/order/hotel/ HTTP/1.1" 200 10766
+INFO 2025-04-29 15:05:49,195 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 15:05:52,851 basehttp "GET /admin/order/hotel/add/ HTTP/1.1" 200 10633
+INFO 2025-04-29 15:05:53,107 basehttp "GET /admin/order/hotel/ HTTP/1.1" 200 10571
+INFO 2025-04-29 15:05:53,693 basehttp "GET /admin/ HTTP/1.1" 200 8588
+INFO 2025-04-29 15:05:57,262 __init__ -- BEGIN Twilio API Request --
+INFO 2025-04-29 15:05:57,286 __init__ POST Request: https://api.twilio.com/2010-04-01/Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json
+INFO 2025-04-29 15:05:57,286 __init__ Headers:
+INFO 2025-04-29 15:05:57,286 __init__ User-Agent : twilio-python/8.5.0 (Windows AMD64) Python/3.11.4
+INFO 2025-04-29 15:05:57,286 __init__ X-Twilio-Client : python-8.5.0
+INFO 2025-04-29 15:05:57,286 __init__ Accept-Charset : utf-8
+INFO 2025-04-29 15:05:57,294 __init__ Content-Type : application/x-www-form-urlencoded
+INFO 2025-04-29 15:05:57,294 __init__ Accept : application/json
+INFO 2025-04-29 15:05:57,294 __init__ -- END Twilio API Request --
+INFO 2025-04-29 15:06:00,528 __init__ Response Status Code: 201
+INFO 2025-04-29 15:06:00,528 __init__ Response Headers: {'Content-Type': 'application/json;charset=utf-8', 'Content-Length': '1027', 'Connection': 'keep-alive', 'Date': 'Tue, 29 Apr 2025 09:35:59 GMT', 'X-Powered-By': 'AT-5000', 'Twilio-Concurrent-Requests': '1', 'Twilio-Request-Id': 'RQ5e332503b870372fc1038cd4c259cdfa', 'Twilio-Request-Duration': '0.117', 'X-Home-Region': 'us1', 'X-Api-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'Accept, Authorization, Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since, Idempotency-Key, X-Pre-Auth-Context, X-Target-Region', 'Access-Control-Allow-Methods': 'GET, POST, PATCH, PUT, DELETE, OPTIONS', 'Access-Control-Expose-Headers': 'ETag, Twilio-Request-Id', 'Access-Control-Allow-Credentials': 'true', 'X-Shenanigans': 'none', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 735a10137848d808c95447df4410f9ee.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'BLR50-P3', 'X-Amz-Cf-Id': 'agt41r_UKdBULBmJPMr-6OyQ4JU0MRlHLz1-eR2zqJ5uyUUl-DBxBA=='}
+INFO 2025-04-29 15:06:00,536 twilio_service Confirmation sent to 9699374269, SID: SM5e332503b870372fc1038cd4c259cdfa
+INFO 2025-04-29 15:06:00,536 basehttp "POST /test-whatsapp/ HTTP/1.1" 200 2542
+INFO 2025-04-29 15:06:11,416 __init__ -- BEGIN Twilio API Request --
+INFO 2025-04-29 15:06:11,416 __init__ POST Request: https://api.twilio.com/2010-04-01/Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json
+INFO 2025-04-29 15:06:11,432 __init__ Headers:
+INFO 2025-04-29 15:06:11,432 __init__ User-Agent : twilio-python/8.5.0 (Windows AMD64) Python/3.11.4
+INFO 2025-04-29 15:06:11,432 __init__ X-Twilio-Client : python-8.5.0
+INFO 2025-04-29 15:06:11,432 __init__ Accept-Charset : utf-8
+INFO 2025-04-29 15:06:11,432 __init__ Content-Type : application/x-www-form-urlencoded
+INFO 2025-04-29 15:06:11,432 __init__ Accept : application/json
+INFO 2025-04-29 15:06:11,432 __init__ -- END Twilio API Request --
+INFO 2025-04-29 15:06:13,337 __init__ Response Status Code: 201
+INFO 2025-04-29 15:06:13,340 __init__ Response Headers: {'Content-Type': 'application/json;charset=utf-8', 'Content-Length': '1027', 'Connection': 'keep-alive', 'Date': 'Tue, 29 Apr 2025 09:36:12 GMT', 'X-Powered-By': 'AT-5000', 'Twilio-Concurrent-Requests': '1', 'Twilio-Request-Id': 'RQb5c5dad4156cec0bfacfcfbe9018d38b', 'Twilio-Request-Duration': '0.117', 'X-Home-Region': 'us1', 'X-Api-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'Accept, Authorization, Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since, Idempotency-Key, X-Pre-Auth-Context, X-Target-Region', 'Access-Control-Allow-Methods': 'GET, POST, PATCH, PUT, DELETE, OPTIONS', 'Access-Control-Expose-Headers': 'ETag, Twilio-Request-Id', 'Access-Control-Allow-Credentials': 'true', 'X-Shenanigans': 'none', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 9f9a8a4ccc654a74f06f14d3b5f5e3d0.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'BLR50-P3', 'X-Amz-Cf-Id': '-RFetyBS095FOZ_ka24eBnLF3Vk8UwUb0oabqAqCSQG8b7oZqcPX4Q=='}
+INFO 2025-04-29 15:06:13,343 twilio_service Confirmation sent to 9699374269, SID: SMb5c5dad4156cec0bfacfcfbe9018d38b
+INFO 2025-04-29 15:06:13,344 basehttp - Broken pipe from ('127.0.0.1', 8151)
+INFO 2025-04-29 15:06:13,595 basehttp "GET /test-whatsapp/ HTTP/1.1" 200 2320
+INFO 2025-04-29 15:06:15,556 basehttp "GET / HTTP/1.1" 200 3209
+INFO 2025-04-29 15:06:17,296 basehttp "GET /order/0a8f1e38-c75e-43a0-942b-5185bc70d8dc/ HTTP/1.1" 200 4518
+INFO 2025-04-29 15:06:50,137 basehttp "GET / HTTP/1.1" 200 3209
+INFO 2025-04-29 15:06:51,615 basehttp "GET /order/c80d3ca5-858d-42f8-96f5-cb5b1c671aab/ HTTP/1.1" 200 4518
+INFO 2025-04-29 15:06:56,722 basehttp "POST /order/c80d3ca5-858d-42f8-96f5-cb5b1c671aab/ HTTP/1.1" 200 4518
+INFO 2025-04-29 15:07:00,051 basehttp "POST /order/c80d3ca5-858d-42f8-96f5-cb5b1c671aab/ HTTP/1.1" 200 4518
+INFO 2025-04-29 15:07:03,234 basehttp "POST /order/c80d3ca5-858d-42f8-96f5-cb5b1c671aab/ HTTP/1.1" 200 4518
+INFO 2025-04-29 15:07:04,540 basehttp "GET / HTTP/1.1" 200 3209
+INFO 2025-04-29 15:07:05,411 basehttp "GET /order/c80d3ca5-858d-42f8-96f5-cb5b1c671aab/ HTTP/1.1" 200 4518
+INFO 2025-04-29 15:07:07,290 basehttp "POST /order/c80d3ca5-858d-42f8-96f5-cb5b1c671aab/ HTTP/1.1" 200 4518
+INFO 2025-04-29 15:07:07,531 basehttp "POST /order/c80d3ca5-858d-42f8-96f5-cb5b1c671aab/ HTTP/1.1" 200 4518
+INFO 2025-04-29 15:08:31,029 basehttp "GET / HTTP/1.1" 200 3209
+INFO 2025-04-29 15:08:41,761 basehttp "GET /order/0a8f1e38-c75e-43a0-942b-5185bc70d8dc/ HTTP/1.1" 200 4518
+INFO 2025-04-29 15:17:21,521 basehttp "GET /order/0a8f1e38-c75e-43a0-942b-5185bc70d8dc/ HTTP/1.1" 200 4518
+INFO 2025-04-29 15:17:24,616 basehttp "POST /order/0a8f1e38-c75e-43a0-942b-5185bc70d8dc/ HTTP/1.1" 200 4518
+INFO 2025-04-29 15:17:26,839 basehttp "GET / HTTP/1.1" 200 3209
+INFO 2025-04-29 15:45:51,870 basehttp "GET / HTTP/1.1" 200 3209
+INFO 2025-04-29 15:45:57,878 basehttp "GET /admin/ HTTP/1.1" 200 8588
+INFO 2025-04-29 19:01:33,514 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-29 19:01:36,029 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:02:14,109 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-29 19:02:14,511 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:07:09,022 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-29 19:07:09,408 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:07:17,501 basehttp "GET / HTTP/1.1" 200 3209
+INFO 2025-04-29 19:07:19,993 basehttp "GET /admin/ HTTP/1.1" 200 8588
+INFO 2025-04-29 19:07:20,005 basehttp "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2025-04-29 19:07:20,005 basehttp "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2025-04-29 19:07:20,006 basehttp "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2025-04-29 19:07:20,011 basehttp "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+INFO 2025-04-29 19:07:20,013 basehttp "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2025-04-29 19:07:20,014 basehttp "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2025-04-29 19:07:20,015 basehttp "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2025-04-29 19:07:20,020 basehttp "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+INFO 2025-04-29 19:07:20,021 basehttp "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+ERROR 2025-04-29 19:07:34,651 log Internal Server Error: /orders/by-date/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 136, in orders_by_date
+    return render(request, 'order/orders_by_date.html', {'grouped_orders': sorted_grouped_orders})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: order/orders_by_date.html
+ERROR 2025-04-29 19:07:34,653 basehttp "GET /orders/by-date/ HTTP/1.1" 500 83927
+INFO 2025-04-29 19:07:47,632 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-29 19:07:48,025 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:07:50,599 basehttp "GET /orders/by-date/ HTTP/1.1" 200 2967
+INFO 2025-04-29 19:08:00,285 basehttp "GET /admin/ HTTP/1.1" 200 8588
+INFO 2025-04-29 19:08:03,047 basehttp "GET /admin/order/order/ HTTP/1.1" 200 13910
+INFO 2025-04-29 19:08:03,072 basehttp "GET /static/admin/css/changelists.css HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:03,077 basehttp "GET /static/admin/js/jquery.init.js HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:03,079 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 19:08:03,081 basehttp "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:03,082 basehttp "GET /static/admin/js/urlify.js HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:03,082 basehttp "GET /static/admin/js/actions.js HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:03,083 basehttp "GET /static/admin/js/core.js HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:03,084 basehttp "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:03,085 basehttp "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:03,085 basehttp "GET /static/admin/js/prepopulate.js HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:03,088 basehttp "GET /static/admin/js/filters.js HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:03,089 basehttp "GET /static/admin/img/search.svg HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:03,093 basehttp "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:03,093 basehttp "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:04,980 basehttp "GET /admin/order/order/2/change/ HTTP/1.1" 200 25712
+INFO 2025-04-29 19:08:05,002 basehttp "GET /static/admin/css/forms.css HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:05,009 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 19:08:05,010 basehttp "GET /static/admin/css/widgets.css HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:05,117 basehttp "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 200 19319
+INFO 2025-04-29 19:08:05,120 basehttp "GET /static/admin/js/inlines.js HTTP/1.1" 200 15526
+INFO 2025-04-29 19:08:05,121 basehttp "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:05,123 basehttp "GET /static/admin/js/change_form.js HTTP/1.1" 304 0
+INFO 2025-04-29 19:08:05,144 basehttp "GET /static/admin/js/calendar.js HTTP/1.1" 200 9141
+INFO 2025-04-29 19:08:05,182 basehttp "GET /static/admin/img/inline-delete.svg HTTP/1.1" 200 560
+INFO 2025-04-29 19:08:05,197 basehttp "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 200 1086
+INFO 2025-04-29 19:09:28,395 basehttp "GET /admin/order/hotel/1/change/?_to_field=id&_popup=1 HTTP/1.1" 200 5675
+INFO 2025-04-29 19:09:28,427 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 19:09:38,374 basehttp "GET /static/admin/img/calendar-icons.svg HTTP/1.1" 200 1094
+INFO 2025-04-29 19:09:50,633 basehttp "GET /admin/order/order/2/history/ HTTP/1.1" 200 7605
+INFO 2025-04-29 19:09:52,110 basehttp "GET /admin/order/order/2/change/ HTTP/1.1" 200 25712
+INFO 2025-04-29 19:10:57,378 autoreload D:\github\whatsapp-food-ordering-system\food\order\models.py changed, reloading.
+INFO 2025-04-29 19:11:07,548 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:11:28,311 autoreload D:\github\whatsapp-food-ordering-system\food\order\models.py changed, reloading.
+INFO 2025-04-29 19:11:28,682 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:11:38,174 autoreload D:\github\whatsapp-food-ordering-system\food\order\models.py changed, reloading.
+INFO 2025-04-29 19:11:38,584 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:11:43,943 autoreload D:\github\whatsapp-food-ordering-system\food\order\models.py changed, reloading.
+INFO 2025-04-29 19:11:44,343 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:12:09,330 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:12:16,058 basehttp "GET /admin/order/order/2/change/ HTTP/1.1" 200 25712
+INFO 2025-04-29 19:12:16,074 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 19:12:20,287 basehttp "GET /admin/order/order/2/change/ HTTP/1.1" 200 25712
+INFO 2025-04-29 19:12:20,311 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 19:12:34,937 autoreload D:\github\whatsapp-food-ordering-system\food\order\admin.py changed, reloading.
+INFO 2025-04-29 19:12:35,450 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:12:40,230 basehttp "GET /admin/order/order/2/change/ HTTP/1.1" 200 25148
+INFO 2025-04-29 19:12:40,246 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 19:13:17,745 autoreload D:\github\whatsapp-food-ordering-system\food\order\admin.py changed, reloading.
+INFO 2025-04-29 19:13:18,262 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:13:21,715 basehttp "GET /admin/order/order/2/change/ HTTP/1.1" 200 25712
+INFO 2025-04-29 19:13:21,731 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 19:13:42,735 autoreload D:\github\whatsapp-food-ordering-system\food\order\models.py changed, reloading.
+INFO 2025-04-29 19:13:43,216 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:16:51,439 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:16:53,626 basehttp "GET /orders/by-date/ HTTP/1.1" 200 2245
+INFO 2025-04-29 19:17:10,924 basehttp "GET /order/0a8f1e38-c75e-43a0-942b-5185bc70d8dc/ HTTP/1.1" 200 4518
+INFO 2025-04-29 19:17:13,783 basehttp "GET /order/c80d3ca5-858d-42f8-96f5-cb5b1c671aab/ HTTP/1.1" 200 4518
+INFO 2025-04-29 19:17:37,345 basehttp "GET /test-whatsapp/ HTTP/1.1" 200 2320
+INFO 2025-04-29 19:17:52,726 __init__ -- BEGIN Twilio API Request --
+INFO 2025-04-29 19:17:52,727 __init__ POST Request: https://api.twilio.com/2010-04-01/Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json
+INFO 2025-04-29 19:17:52,727 __init__ Headers:
+INFO 2025-04-29 19:17:52,727 __init__ User-Agent : twilio-python/8.5.0 (Windows AMD64) Python/3.11.4
+INFO 2025-04-29 19:17:52,728 __init__ X-Twilio-Client : python-8.5.0
+INFO 2025-04-29 19:17:52,728 __init__ Accept-Charset : utf-8
+INFO 2025-04-29 19:17:52,729 __init__ Content-Type : application/x-www-form-urlencoded
+INFO 2025-04-29 19:17:52,729 __init__ Accept : application/json
+INFO 2025-04-29 19:17:52,730 __init__ -- END Twilio API Request --
+INFO 2025-04-29 19:17:53,583 __init__ Response Status Code: 201
+INFO 2025-04-29 19:17:53,584 __init__ Response Headers: {'Content-Type': 'application/json;charset=utf-8', 'Content-Length': '1027', 'Connection': 'keep-alive', 'Date': 'Tue, 29 Apr 2025 13:47:53 GMT', 'X-Powered-By': 'AT-5000', 'Twilio-Concurrent-Requests': '1', 'Twilio-Request-Id': 'RQ619e8d8980544e5ef90d77711d4f1b25', 'Twilio-Request-Duration': '0.122', 'X-Home-Region': 'us1', 'X-Api-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'Accept, Authorization, Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since, Idempotency-Key, X-Pre-Auth-Context, X-Target-Region', 'Access-Control-Allow-Methods': 'GET, POST, PATCH, PUT, DELETE, OPTIONS', 'Access-Control-Expose-Headers': 'ETag, Twilio-Request-Id', 'Access-Control-Allow-Credentials': 'true', 'X-Shenanigans': 'none', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 e298dbeec0761926a898e5976abbf698.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'BLR50-P3', 'X-Amz-Cf-Id': 'Og2k5lEyheIaeE-3ZOcAyo4d1wFzm7Frm6-3QZanNqjqYVoP7ddJEg=='}
+INFO 2025-04-29 19:17:53,588 twilio_service Confirmation sent to 9699374269, SID: SM619e8d8980544e5ef90d77711d4f1b25
+INFO 2025-04-29 19:17:53,593 basehttp "POST /test-whatsapp/ HTTP/1.1" 200 2542
+INFO 2025-04-29 19:18:01,710 basehttp "GET /test-whatsapp/ HTTP/1.1" 200 2320
+INFO 2025-04-29 19:18:03,350 basehttp "GET / HTTP/1.1" 200 4259
+INFO 2025-04-29 19:18:15,315 basehttp "GET /admin/ HTTP/1.1" 200 8588
+INFO 2025-04-29 19:18:15,615 basehttp "GET /orders/by-date/ HTTP/1.1" 200 3245
+INFO 2025-04-29 19:18:15,869 basehttp "GET /orders/by-date/ HTTP/1.1" 200 3245
+INFO 2025-04-29 19:22:58,669 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-29 19:23:01,155 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:23:05,135 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-29 19:23:05,611 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:23:11,761 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-29 19:23:12,161 autoreload Watching for file changes with StatReloader
+ERROR 2025-04-29 19:23:23,295 log Internal Server Error: /place-order/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 162, in tomorrow_menu_view
+    return render(request, 'order/tomorrow_menu.html', {
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: order/tomorrow_menu.html
+ERROR 2025-04-29 19:23:23,297 basehttp "GET /place-order/ HTTP/1.1" 500 83255
+INFO 2025-04-29 19:23:47,382 basehttp "GET /place-order/ HTTP/1.1" 200 1767
+ERROR 2025-04-29 19:23:56,062 log Internal Server Error: /place-order/submit/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 183, in place_order_view
+    order = Order.objects.create(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 822, in save
+    self.save_base(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 909, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1067, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1108, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1822, in execute_sql
+    for sql, params in self.as_sql():
+                       ^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1745, in as_sql
+    value_rows = [
+                 ^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1746, in <listcomp>
+    [
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1747, in <listcomp>
+    self.prepare_value(field, self.pre_save_val(field, obj))
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1686, in prepare_value
+    return field.get_db_prep_save(value, connection=self.connection)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\fields\__init__.py", line 1013, in get_db_prep_save
+    return self.get_db_prep_value(value, connection=connection, prepared=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\fields\__init__.py", line 1530, in get_db_prep_value
+    value = self.get_prep_value(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\fields\__init__.py", line 1525, in get_prep_value
+    return self.to_python(value)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\fields\__init__.py", line 1491, in to_python
+    raise exceptions.ValidationError(
+django.core.exceptions.ValidationError: ['“April 30, 2025” value has an invalid date format. It must be in YYYY-MM-DD format.']
+ERROR 2025-04-29 19:23:56,069 basehttp "POST /place-order/submit/ HTTP/1.1" 500 155801
+ERROR 2025-04-29 19:23:58,786 log Internal Server Error: /place-order/submit/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 183, in place_order_view
+    order = Order.objects.create(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 822, in save
+    self.save_base(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 909, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1067, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1108, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1822, in execute_sql
+    for sql, params in self.as_sql():
+                       ^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1745, in as_sql
+    value_rows = [
+                 ^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1746, in <listcomp>
+    [
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1747, in <listcomp>
+    self.prepare_value(field, self.pre_save_val(field, obj))
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1686, in prepare_value
+    return field.get_db_prep_save(value, connection=self.connection)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\fields\__init__.py", line 1013, in get_db_prep_save
+    return self.get_db_prep_value(value, connection=connection, prepared=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\fields\__init__.py", line 1530, in get_db_prep_value
+    value = self.get_prep_value(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\fields\__init__.py", line 1525, in get_prep_value
+    return self.to_python(value)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\fields\__init__.py", line 1491, in to_python
+    raise exceptions.ValidationError(
+django.core.exceptions.ValidationError: ['“April 30, 2025” value has an invalid date format. It must be in YYYY-MM-DD format.']
+ERROR 2025-04-29 19:23:58,791 basehttp "POST /place-order/submit/ HTTP/1.1" 500 155801
+INFO 2025-04-29 19:33:14,864 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-29 19:33:15,315 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:33:27,547 autoreload D:\github\whatsapp-food-ordering-system\food\order\services\twilio_service.py changed, reloading.
+INFO 2025-04-29 19:33:28,099 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:34:50,914 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-29 19:34:51,289 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:35:17,618 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-29 19:35:18,045 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:35:21,591 basehttp "GET /place-order/ HTTP/1.1" 200 9875
+INFO 2025-04-29 19:35:35,567 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-29 19:35:36,227 autoreload Watching for file changes with StatReloader
+WARNING 2025-04-29 19:35:37,088 log Not Found: /orders/by-date/
+WARNING 2025-04-29 19:35:37,090 basehttp "GET /orders/by-date/ HTTP/1.1" 404 3620
+INFO 2025-04-29 19:35:45,330 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-29 19:35:45,744 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:35:47,580 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-29 19:35:47,999 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 19:35:49,728 basehttp "GET /place-order HTTP/1.1" 200 9875
+INFO 2025-04-29 19:35:51,814 basehttp "GET /place-order HTTP/1.1" 200 9875
+INFO 2025-04-29 19:36:24,359 basehttp "GET /place-order HTTP/1.1" 200 9982
+INFO 2025-04-29 19:36:50,365 basehttp "GET /place-order HTTP/1.1" 200 10082
+INFO 2025-04-29 19:36:51,445 basehttp "GET /get-hotels-for-item/1/ HTTP/1.1" 200 41
+INFO 2025-04-29 19:37:08,127 __init__ -- BEGIN Twilio API Request --
+INFO 2025-04-29 19:37:08,128 __init__ POST Request: https://api.twilio.com/2010-04-01/Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json
+INFO 2025-04-29 19:37:08,128 __init__ Headers:
+INFO 2025-04-29 19:37:08,128 __init__ User-Agent : twilio-python/8.5.0 (Windows AMD64) Python/3.11.4
+INFO 2025-04-29 19:37:08,129 __init__ X-Twilio-Client : python-8.5.0
+INFO 2025-04-29 19:37:08,129 __init__ Accept-Charset : utf-8
+INFO 2025-04-29 19:37:08,129 __init__ Content-Type : application/x-www-form-urlencoded
+INFO 2025-04-29 19:37:08,130 __init__ Accept : application/json
+INFO 2025-04-29 19:37:08,130 __init__ -- END Twilio API Request --
+INFO 2025-04-29 19:37:10,835 __init__ Response Status Code: 201
+INFO 2025-04-29 19:37:10,836 __init__ Response Headers: {'Content-Type': 'application/json;charset=utf-8', 'Content-Length': '900', 'Connection': 'keep-alive', 'Date': 'Tue, 29 Apr 2025 14:07:09 GMT', 'X-Powered-By': 'AT-5000', 'Twilio-Concurrent-Requests': '1', 'Twilio-Request-Id': 'RQ3f8be476a05d01489f09f50cb0545b97', 'Twilio-Request-Duration': '0.099', 'X-Home-Region': 'us1', 'X-Api-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'Accept, Authorization, Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since, Idempotency-Key, X-Pre-Auth-Context, X-Target-Region', 'Access-Control-Allow-Methods': 'GET, POST, PATCH, PUT, DELETE, OPTIONS', 'Access-Control-Expose-Headers': 'ETag, Twilio-Request-Id', 'Access-Control-Allow-Credentials': 'true', 'X-Shenanigans': 'none', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 48dd03fa5172adbfe467ac1a56304afa.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'BLR50-P3', 'X-Amz-Cf-Id': 'QyIPXlUsoM_HbpmWVgdlBC1ttAWC1Ktpyk1MMJIpj8L75gJSmEwqVw=='}
+INFO 2025-04-29 19:37:10,837 twilio_service Message sent to 9699374269, SID: SM3f8be476a05d01489f09f50cb0545b97
+INFO 2025-04-29 19:37:10,838 basehttp "POST /submit-order/ HTTP/1.1" 200 110
+INFO 2025-04-29 20:11:15,191 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-29 20:11:15,653 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 20:12:18,254 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-29 20:12:18,624 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 20:13:09,995 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-29 20:13:10,390 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 20:13:14,424 basehttp "GET /place-order HTTP/1.1" 200 10082
+INFO 2025-04-29 20:13:21,900 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-29 20:13:22,305 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 20:13:26,996 basehttp "GET /order-summary HTTP/1.1" 200 14079
+INFO 2025-04-29 20:13:38,708 basehttp "GET /place-order HTTP/1.1" 200 10082
+INFO 2025-04-29 20:13:46,368 basehttp "POST /orders/update-status/c80d3ca5-858d-42f8-96f5-cb5b1c671aab/ HTTP/1.1" 200 17
+INFO 2025-04-29 20:13:47,888 basehttp "GET /order-summary HTTP/1.1" 200 13986
+INFO 2025-04-29 20:13:49,254 basehttp "GET /order-summary HTTP/1.1" 200 13986
+INFO 2025-04-29 20:13:50,949 basehttp "GET /order-summary HTTP/1.1" 200 13986
+INFO 2025-04-29 20:13:52,274 basehttp "POST /orders/place-bulk-orders/ HTTP/1.1" 200 37
+INFO 2025-04-29 20:13:53,799 basehttp "GET /order-summary HTTP/1.1" 200 13548
+INFO 2025-04-29 20:13:56,174 basehttp "GET /order-summary HTTP/1.1" 200 13548
+INFO 2025-04-29 20:13:58,909 basehttp "GET /place-order HTTP/1.1" 200 10082
+INFO 2025-04-29 20:17:39,228 basehttp "GET /place-order HTTP/1.1" 200 17082
+WARNING 2025-04-29 20:17:39,264 log Not Found: /get-my-orders/
+WARNING 2025-04-29 20:17:39,264 basehttp "GET /get-my-orders/ HTTP/1.1" 404 4215
+WARNING 2025-04-29 20:17:39,264 log Not Found: /get-order-summary/
+WARNING 2025-04-29 20:17:39,264 basehttp "GET /get-order-summary/ HTTP/1.1" 404 4227
+INFO 2025-04-29 20:17:48,782 basehttp "GET /place-order HTTP/1.1" 200 17082
+WARNING 2025-04-29 20:17:48,814 log Not Found: /get-my-orders/
+WARNING 2025-04-29 20:17:48,814 log Not Found: /get-order-summary/
+WARNING 2025-04-29 20:17:48,814 basehttp "GET /get-my-orders/ HTTP/1.1" 404 4215
+WARNING 2025-04-29 20:17:48,814 basehttp "GET /get-order-summary/ HTTP/1.1" 404 4227
+INFO 2025-04-29 20:17:51,635 basehttp "GET /get-hotels-for-item/1/ HTTP/1.1" 200 41
+INFO 2025-04-29 20:17:56,661 __init__ -- BEGIN Twilio API Request --
+INFO 2025-04-29 20:17:56,669 __init__ POST Request: https://api.twilio.com/2010-04-01/Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json
+INFO 2025-04-29 20:17:56,669 __init__ Headers:
+INFO 2025-04-29 20:17:56,669 __init__ User-Agent : twilio-python/8.5.0 (Windows AMD64) Python/3.11.4
+INFO 2025-04-29 20:17:56,669 __init__ X-Twilio-Client : python-8.5.0
+INFO 2025-04-29 20:17:56,678 __init__ Accept-Charset : utf-8
+INFO 2025-04-29 20:17:56,678 __init__ Content-Type : application/x-www-form-urlencoded
+INFO 2025-04-29 20:17:56,678 __init__ Accept : application/json
+INFO 2025-04-29 20:17:56,678 __init__ -- END Twilio API Request --
+INFO 2025-04-29 20:17:57,704 __init__ Response Status Code: 201
+INFO 2025-04-29 20:17:57,704 __init__ Response Headers: {'Content-Type': 'application/json;charset=utf-8', 'Content-Length': '900', 'Connection': 'keep-alive', 'Date': 'Tue, 29 Apr 2025 14:47:57 GMT', 'X-Powered-By': 'AT-5000', 'Twilio-Concurrent-Requests': '1', 'Twilio-Request-Id': 'RQe720652cc09acd80a015c3c10c82ca44', 'Twilio-Request-Duration': '0.113', 'X-Home-Region': 'us1', 'X-Api-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'Accept, Authorization, Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since, Idempotency-Key, X-Pre-Auth-Context, X-Target-Region', 'Access-Control-Allow-Methods': 'GET, POST, PATCH, PUT, DELETE, OPTIONS', 'Access-Control-Expose-Headers': 'ETag, Twilio-Request-Id', 'Access-Control-Allow-Credentials': 'true', 'X-Shenanigans': 'none', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 4cd05d047766f76eb43f5ed75172e95e.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'BLR50-P3', 'X-Amz-Cf-Id': '95x5Z3cmBJQYrBsETHipEDKSAgCnjk6iY76GR2yDfw0nIuTeWUyxTg=='}
+INFO 2025-04-29 20:17:57,713 twilio_service Message sent to 9699374269, SID: SMe720652cc09acd80a015c3c10c82ca44
+INFO 2025-04-29 20:17:57,713 basehttp "POST /submit-order/ HTTP/1.1" 200 110
+WARNING 2025-04-29 20:17:57,728 log Not Found: /get-order-summary/
+WARNING 2025-04-29 20:17:57,728 basehttp "GET /get-order-summary/ HTTP/1.1" 404 4227
+WARNING 2025-04-29 20:17:57,728 log Not Found: /get-my-orders/
+WARNING 2025-04-29 20:17:57,736 basehttp "GET /get-my-orders/ HTTP/1.1" 404 4215
+INFO 2025-04-29 20:18:02,755 basehttp "GET /place-order HTTP/1.1" 200 17082
+WARNING 2025-04-29 20:18:02,779 log Not Found: /get-order-summary/
+WARNING 2025-04-29 20:18:02,779 log Not Found: /get-my-orders/
+WARNING 2025-04-29 20:18:02,779 basehttp "GET /get-order-summary/ HTTP/1.1" 404 4227
+WARNING 2025-04-29 20:18:02,779 basehttp "GET /get-my-orders/ HTTP/1.1" 404 4215
+WARNING 2025-04-29 20:18:33,453 log Not Found: /get-order-summary/
+WARNING 2025-04-29 20:18:33,461 log Not Found: /get-my-orders/
+WARNING 2025-04-29 20:18:33,461 basehttp "GET /get-order-summary/ HTTP/1.1" 404 4227
+WARNING 2025-04-29 20:18:33,461 basehttp "GET /get-my-orders/ HTTP/1.1" 404 4215
+WARNING 2025-04-29 20:19:02,800 log Not Found: /get-my-orders/
+WARNING 2025-04-29 20:19:02,800 log Not Found: /get-order-summary/
+WARNING 2025-04-29 20:19:02,800 basehttp "GET /get-my-orders/ HTTP/1.1" 404 4215
+WARNING 2025-04-29 20:19:02,807 basehttp "GET /get-order-summary/ HTTP/1.1" 404 4227
+WARNING 2025-04-29 20:19:33,438 log Not Found: /get-my-orders/
+WARNING 2025-04-29 20:19:33,446 basehttp "GET /get-my-orders/ HTTP/1.1" 404 4215
+WARNING 2025-04-29 20:19:33,446 log Not Found: /get-order-summary/
+WARNING 2025-04-29 20:19:33,446 basehttp "GET /get-order-summary/ HTTP/1.1" 404 4227
+WARNING 2025-04-29 20:20:03,450 log Not Found: /get-my-orders/
+WARNING 2025-04-29 20:20:03,450 log Not Found: /get-order-summary/
+WARNING 2025-04-29 20:20:03,458 basehttp "GET /get-order-summary/ HTTP/1.1" 404 4227
+WARNING 2025-04-29 20:20:03,458 basehttp "GET /get-my-orders/ HTTP/1.1" 404 4215
+INFO 2025-04-29 20:20:26,595 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-29 20:20:27,179 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 20:20:46,462 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-29 20:20:46,886 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 20:20:50,766 basehttp "GET /place-order HTTP/1.1" 200 10082
+INFO 2025-04-29 20:20:57,716 basehttp "GET / HTTP/1.1" 200 17082
+INFO 2025-04-29 20:20:57,772 basehttp "GET /get-my-orders/ HTTP/1.1" 200 738
+INFO 2025-04-29 20:20:57,772 basehttp "GET /get-order-summary/ HTTP/1.1" 200 82
+INFO 2025-04-29 20:21:04,030 basehttp "GET /get-hotels-for-item/1/ HTTP/1.1" 200 41
+INFO 2025-04-29 20:21:09,289 basehttp "POST /submit-order/ HTTP/1.1" 200 110
+INFO 2025-04-29 20:21:09,305 basehttp "GET /get-order-summary/ HTTP/1.1" 200 82
+INFO 2025-04-29 20:21:09,313 basehttp "GET /get-my-orders/ HTTP/1.1" 200 918
+INFO 2025-04-29 20:21:18,270 basehttp "GET /get-hotels-for-item/1/ HTTP/1.1" 200 41
+INFO 2025-04-29 20:21:23,045 basehttp "POST /submit-order/ HTTP/1.1" 200 110
+INFO 2025-04-29 20:21:23,061 basehttp "GET /get-order-summary/ HTTP/1.1" 200 82
+INFO 2025-04-29 20:21:23,069 basehttp "GET /get-my-orders/ HTTP/1.1" 200 1098
+INFO 2025-04-29 20:21:27,784 basehttp "GET /get-order-summary/ HTTP/1.1" 200 82
+INFO 2025-04-29 20:21:27,793 basehttp "GET /get-my-orders/ HTTP/1.1" 200 1098
+INFO 2025-04-29 20:21:32,382 basehttp "GET /get-hotels-for-item/1/ HTTP/1.1" 200 41
+INFO 2025-04-29 20:21:37,678 basehttp "POST /submit-order/ HTTP/1.1" 200 110
+INFO 2025-04-29 20:21:37,694 basehttp "GET /get-order-summary/ HTTP/1.1" 200 82
+INFO 2025-04-29 20:21:37,702 basehttp "GET /get-my-orders/ HTTP/1.1" 200 1278
+INFO 2025-04-29 20:21:42,435 basehttp "GET /get-hotels-for-item/1/ HTTP/1.1" 200 41
+INFO 2025-04-29 20:21:57,797 basehttp "GET /get-order-summary/ HTTP/1.1" 200 82
+INFO 2025-04-29 20:21:57,813 basehttp "GET /get-my-orders/ HTTP/1.1" 200 1278
+INFO 2025-04-29 20:22:14,411 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-29 20:22:14,888 autoreload Watching for file changes with StatReloader
+WARNING 2025-04-29 20:22:28,472 log Not Found: /get-my-orders/
+WARNING 2025-04-29 20:22:28,472 log Not Found: /get-order-summary/
+WARNING 2025-04-29 20:22:28,472 basehttp "GET /get-my-orders/ HTTP/1.1" 404 3617
+WARNING 2025-04-29 20:22:28,479 basehttp "GET /get-order-summary/ HTTP/1.1" 404 3629
+INFO 2025-04-29 20:22:40,393 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-29 20:22:40,901 autoreload Watching for file changes with StatReloader
+WARNING 2025-04-29 20:22:42,267 log Not Found: /
+WARNING 2025-04-29 20:22:42,267 basehttp "GET / HTTP/1.1" 404 3557
+INFO 2025-04-29 20:23:02,197 basehttp "GET /place-order HTTP/1.1" 200 10082
+INFO 2025-04-29 20:23:03,696 basehttp "GET /get-hotels-for-item/1/ HTTP/1.1" 200 41
+INFO 2025-04-29 20:23:09,252 __init__ -- BEGIN Twilio API Request --
+INFO 2025-04-29 20:23:09,254 __init__ POST Request: https://api.twilio.com/2010-04-01/Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json
+INFO 2025-04-29 20:23:09,254 __init__ Headers:
+INFO 2025-04-29 20:23:09,254 __init__ User-Agent : twilio-python/8.5.0 (Windows AMD64) Python/3.11.4
+INFO 2025-04-29 20:23:09,254 __init__ X-Twilio-Client : python-8.5.0
+INFO 2025-04-29 20:23:09,254 __init__ Accept-Charset : utf-8
+INFO 2025-04-29 20:23:09,254 __init__ Content-Type : application/x-www-form-urlencoded
+INFO 2025-04-29 20:23:09,254 __init__ Accept : application/json
+INFO 2025-04-29 20:23:09,254 __init__ -- END Twilio API Request --
+INFO 2025-04-29 20:23:10,821 __init__ Response Status Code: 201
+INFO 2025-04-29 20:23:10,821 __init__ Response Headers: {'Content-Type': 'application/json;charset=utf-8', 'Content-Length': '900', 'Connection': 'keep-alive', 'Date': 'Tue, 29 Apr 2025 14:53:10 GMT', 'X-Powered-By': 'AT-5000', 'Twilio-Concurrent-Requests': '1', 'Twilio-Request-Id': 'RQ95bd6a164f56782cadd31fdf7d88a7ef', 'Twilio-Request-Duration': '0.110', 'X-Home-Region': 'us1', 'X-Api-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'Accept, Authorization, Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since, Idempotency-Key, X-Pre-Auth-Context, X-Target-Region', 'Access-Control-Allow-Methods': 'GET, POST, PATCH, PUT, DELETE, OPTIONS', 'Access-Control-Expose-Headers': 'ETag, Twilio-Request-Id', 'Access-Control-Allow-Credentials': 'true', 'X-Shenanigans': 'none', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 174d7a5290106347dd8953db32e63e4e.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'BLR50-P3', 'X-Amz-Cf-Id': 'vKNrs3wKaz8dfUtgG-SUuhdh0iaIHt_aqjbO7FPmgavn5SlAXjrUzg=='}
+INFO 2025-04-29 20:23:10,821 twilio_service Message sent to 9699374269, SID: SM95bd6a164f56782cadd31fdf7d88a7ef
+INFO 2025-04-29 20:23:10,827 basehttp "POST /submit-order/ HTTP/1.1" 200 110
+INFO 2025-04-29 20:23:12,988 basehttp "GET /place-order HTTP/1.1" 200 10082
+INFO 2025-04-29 20:23:14,241 basehttp "GET /get-hotels-for-item/1/ HTTP/1.1" 200 41
+WARNING 2025-04-29 20:23:17,975 log Not Found: /
+WARNING 2025-04-29 20:23:17,975 basehttp "GET / HTTP/1.1" 404 3557
+INFO 2025-04-29 23:29:45,066 autoreload D:\github\whatsapp-food-ordering-system\food\order\models.py changed, reloading.
+INFO 2025-04-29 23:29:45,732 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 23:30:01,966 autoreload D:\github\whatsapp-food-ordering-system\food\order\services\twilio_service.py changed, reloading.
+INFO 2025-04-29 23:30:02,502 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 23:30:53,122 autoreload D:\github\whatsapp-food-ordering-system\food\order\services\order_service.py changed, reloading.
+INFO 2025-04-29 23:30:53,611 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 23:31:31,225 autoreload D:\github\whatsapp-food-ordering-system\food\order\admin.py changed, reloading.
+INFO 2025-04-29 23:31:31,801 autoreload Watching for file changes with StatReloader
+INFO 2025-04-29 23:32:28,877 autoreload Watching for file changes with StatReloader
+WARNING 2025-04-29 23:32:30,871 log Not Found: /
+WARNING 2025-04-29 23:32:30,879 basehttp "GET / HTTP/1.1" 404 3557
+INFO 2025-04-29 23:32:35,634 basehttp "GET /dashboard HTTP/1.1" 301 0
+INFO 2025-04-29 23:32:35,666 basehttp "GET /dashboard/ HTTP/1.1" 200 10584
+INFO 2025-04-29 23:32:56,758 basehttp "GET /place-order HTTP/1.1" 200 10082
+INFO 2025-04-29 23:33:04,493 basehttp "GET /test-whatsapp/ HTTP/1.1" 200 2459
+INFO 2025-04-29 23:33:11,409 basehttp "GET /test-whatsapp/ HTTP/1.1" 200 2459
+INFO 2025-04-29 23:33:14,913 basehttp "GET /admin/ HTTP/1.1" 200 8588
+INFO 2025-04-29 23:33:14,929 basehttp "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:14,929 basehttp "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:14,929 basehttp "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:14,937 basehttp "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:14,937 basehttp "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:14,937 basehttp "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:14,945 basehttp "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:14,954 basehttp "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:14,954 basehttp "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:17,763 basehttp "GET /admin/order/fooditem/ HTTP/1.1" 200 10402
+INFO 2025-04-29 23:33:17,795 basehttp "GET /static/admin/css/changelists.css HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:17,799 basehttp "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:17,803 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 23:33:17,811 basehttp "GET /static/admin/js/jquery.init.js HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:17,811 basehttp "GET /static/admin/js/urlify.js HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:17,811 basehttp "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:17,811 basehttp "GET /static/admin/js/actions.js HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:17,811 basehttp "GET /static/admin/js/core.js HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:17,835 basehttp "GET /static/admin/js/prepopulate.js HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:17,843 basehttp "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:17,843 basehttp "GET /static/admin/img/search.svg HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:17,851 basehttp "GET /static/admin/js/filters.js HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:17,851 basehttp "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:21,741 basehttp "GET /admin/order/vendor/ HTTP/1.1" 200 12343
+INFO 2025-04-29 23:33:21,765 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 23:33:21,781 basehttp "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:23,301 basehttp "GET /admin/order/vendor/2/change/ HTTP/1.1" 200 12556
+INFO 2025-04-29 23:33:23,317 basehttp "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:23,317 basehttp "GET /static/admin/css/forms.css HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:23,325 basehttp "GET /static/admin/css/widgets.css HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:23,325 basehttp "GET /static/admin/js/change_form.js HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:23,325 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 23:33:37,133 basehttp "POST /admin/order/vendor/2/change/ HTTP/1.1" 302 0
+INFO 2025-04-29 23:33:37,149 basehttp "GET /admin/order/vendor/ HTTP/1.1" 200 12570
+INFO 2025-04-29 23:33:37,165 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 23:33:37,173 basehttp "GET /static/admin/img/icon-yes.svg HTTP/1.1" 304 0
+INFO 2025-04-29 23:33:41,139 basehttp "GET /admin/order/vendor/1/change/ HTTP/1.1" 200 12574
+INFO 2025-04-29 23:33:41,164 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 23:33:45,378 basehttp "POST /admin/order/vendor/1/change/ HTTP/1.1" 302 0
+INFO 2025-04-29 23:33:45,410 basehttp "GET /admin/order/vendor/ HTTP/1.1" 200 12579
+INFO 2025-04-29 23:33:45,434 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-29 23:33:48,719 basehttp "GET /test-whatsapp/ HTTP/1.1" 200 2459
+INFO 2025-04-29 23:33:53,792 __init__ -- BEGIN Twilio API Request --
+INFO 2025-04-29 23:33:53,800 __init__ POST Request: https://api.twilio.com/2010-04-01/Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json
+INFO 2025-04-29 23:33:53,800 __init__ Headers:
+INFO 2025-04-29 23:33:53,800 __init__ User-Agent : twilio-python/8.5.0 (Windows AMD64) Python/3.11.4
+INFO 2025-04-29 23:33:53,800 __init__ X-Twilio-Client : python-8.5.0
+INFO 2025-04-29 23:33:53,800 __init__ Accept-Charset : utf-8
+INFO 2025-04-29 23:33:53,800 __init__ Content-Type : application/x-www-form-urlencoded
+INFO 2025-04-29 23:33:53,800 __init__ Accept : application/json
+INFO 2025-04-29 23:33:53,800 __init__ -- END Twilio API Request --
+INFO 2025-04-29 23:33:55,629 __init__ Response Status Code: 201
+INFO 2025-04-29 23:33:55,629 __init__ Response Headers: {'Content-Type': 'application/json;charset=utf-8', 'Content-Length': '1028', 'Connection': 'keep-alive', 'Date': 'Tue, 29 Apr 2025 18:03:55 GMT', 'X-Powered-By': 'AT-5000', 'Twilio-Concurrent-Requests': '1', 'Twilio-Request-Id': 'RQ391ab593ca7e026f51b057f379e57640', 'Twilio-Request-Duration': '0.117', 'X-Home-Region': 'us1', 'X-Api-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'Accept, Authorization, Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since, Idempotency-Key, X-Pre-Auth-Context, X-Target-Region', 'Access-Control-Allow-Methods': 'GET, POST, PATCH, PUT, DELETE, OPTIONS', 'Access-Control-Expose-Headers': 'ETag, Twilio-Request-Id', 'Access-Control-Allow-Credentials': 'true', 'X-Shenanigans': 'none', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 6a1cfd7b3acdeec225ecef23857d8de6.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'BLR50-P3', 'X-Amz-Cf-Id': 'W-LqGwTrIG60jmSR6prYrOUdAIf2N6_ZNmbcwGBIAQF1AgFT_FKsLg=='}
+INFO 2025-04-29 23:33:55,629 twilio_service Message sent to +919699374269, SID: SM391ab593ca7e026f51b057f379e57640
+INFO 2025-04-29 23:33:55,629 __init__ -- BEGIN Twilio API Request --
+INFO 2025-04-29 23:33:55,629 __init__ POST Request: https://api.twilio.com/2010-04-01/Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json
+INFO 2025-04-29 23:33:55,629 __init__ Headers:
+INFO 2025-04-29 23:33:55,629 __init__ User-Agent : twilio-python/8.5.0 (Windows AMD64) Python/3.11.4
+INFO 2025-04-29 23:33:55,636 __init__ X-Twilio-Client : python-8.5.0
+INFO 2025-04-29 23:33:55,636 __init__ Accept-Charset : utf-8
+INFO 2025-04-29 23:33:55,636 __init__ Content-Type : application/x-www-form-urlencoded
+INFO 2025-04-29 23:33:55,636 __init__ Accept : application/json
+INFO 2025-04-29 23:33:55,636 __init__ -- END Twilio API Request --
+INFO 2025-04-29 23:33:56,003 __init__ -- BEGIN Twilio API Request --
+INFO 2025-04-29 23:33:56,003 __init__ POST Request: https://api.twilio.com/2010-04-01/Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json
+INFO 2025-04-29 23:33:56,003 __init__ Headers:
+INFO 2025-04-29 23:33:56,011 __init__ User-Agent : twilio-python/8.5.0 (Windows AMD64) Python/3.11.4
+INFO 2025-04-29 23:33:56,011 __init__ X-Twilio-Client : python-8.5.0
+INFO 2025-04-29 23:33:56,011 __init__ Accept-Charset : utf-8
+INFO 2025-04-29 23:33:56,011 __init__ Content-Type : application/x-www-form-urlencoded
+INFO 2025-04-29 23:33:56,011 __init__ Accept : application/json
+INFO 2025-04-29 23:33:56,011 __init__ -- END Twilio API Request --
+INFO 2025-04-29 23:33:56,067 __init__ Response Status Code: 201
+INFO 2025-04-29 23:33:56,067 __init__ Response Headers: {'Content-Type': 'application/json;charset=utf-8', 'Content-Length': '1152', 'Connection': 'keep-alive', 'Date': 'Tue, 29 Apr 2025 18:03:55 GMT', 'X-Powered-By': 'AT-5000', 'Twilio-Concurrent-Requests': '1', 'Twilio-Request-Id': 'RQ19d7bf200c3b80f0e2701f069a8ab7c7', 'Twilio-Request-Duration': '0.117', 'X-Home-Region': 'us1', 'X-Api-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'Accept, Authorization, Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since, Idempotency-Key, X-Pre-Auth-Context, X-Target-Region', 'Access-Control-Allow-Methods': 'GET, POST, PATCH, PUT, DELETE, OPTIONS', 'Access-Control-Expose-Headers': 'ETag, Twilio-Request-Id', 'Access-Control-Allow-Credentials': 'true', 'X-Shenanigans': 'none', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 6a1cfd7b3acdeec225ecef23857d8de6.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'BLR50-P3', 'X-Amz-Cf-Id': 'jHQIlatK2wTummqBp06UdGXug4bxvJCgN_QPbQG0LbGdVuSDzSnCKw=='}
+INFO 2025-04-29 23:33:56,067 twilio_service Message sent to +918087825684, SID: SM19d7bf200c3b80f0e2701f069a8ab7c7
+INFO 2025-04-29 23:33:56,067 order_service Order e9f08e99-2ff5-43c3-a8b9-09c18d66e195 forwarded to central kitchen at +918087825684
+INFO 2025-04-29 23:33:56,075 basehttp - Broken pipe from ('127.0.0.1', 34741)
+INFO 2025-04-29 23:33:56,655 __init__ Response Status Code: 201
+INFO 2025-04-29 23:33:56,655 __init__ Response Headers: {'Content-Type': 'application/json;charset=utf-8', 'Content-Length': '1028', 'Connection': 'keep-alive', 'Date': 'Tue, 29 Apr 2025 18:03:56 GMT', 'X-Powered-By': 'AT-5000', 'Twilio-Concurrent-Requests': '1', 'Twilio-Request-Id': 'RQ23aea4bffbf8cd0bcc0e4311667635c0', 'Twilio-Request-Duration': '0.119', 'X-Home-Region': 'us1', 'X-Api-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'Accept, Authorization, Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since, Idempotency-Key, X-Pre-Auth-Context, X-Target-Region', 'Access-Control-Allow-Methods': 'GET, POST, PATCH, PUT, DELETE, OPTIONS', 'Access-Control-Expose-Headers': 'ETag, Twilio-Request-Id', 'Access-Control-Allow-Credentials': 'true', 'X-Shenanigans': 'none', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 02b87135ef4ebf435ae83274a19e0a76.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'BLR50-P3', 'X-Amz-Cf-Id': '1tiQp1W_AzS6wb4q4rbunbECunWj28Mt8gTbBhsn887C_KSRxxRg0g=='}
+INFO 2025-04-29 23:33:56,663 twilio_service Message sent to +919699374269, SID: SM23aea4bffbf8cd0bcc0e4311667635c0
+INFO 2025-04-29 23:33:56,663 __init__ -- BEGIN Twilio API Request --
+INFO 2025-04-29 23:33:56,663 __init__ POST Request: https://api.twilio.com/2010-04-01/Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json
+INFO 2025-04-29 23:33:56,663 __init__ Headers:
+INFO 2025-04-29 23:33:56,671 __init__ User-Agent : twilio-python/8.5.0 (Windows AMD64) Python/3.11.4
+INFO 2025-04-29 23:33:56,671 __init__ X-Twilio-Client : python-8.5.0
+INFO 2025-04-29 23:33:56,671 __init__ Accept-Charset : utf-8
+INFO 2025-04-29 23:33:56,671 __init__ Content-Type : application/x-www-form-urlencoded
+INFO 2025-04-29 23:33:56,671 __init__ Accept : application/json
+INFO 2025-04-29 23:33:56,671 __init__ -- END Twilio API Request --
+INFO 2025-04-29 23:33:57,231 __init__ Response Status Code: 201
+INFO 2025-04-29 23:33:57,231 __init__ Response Headers: {'Content-Type': 'application/json;charset=utf-8', 'Content-Length': '1152', 'Connection': 'keep-alive', 'Date': 'Tue, 29 Apr 2025 18:03:56 GMT', 'X-Powered-By': 'AT-5000', 'Twilio-Concurrent-Requests': '1', 'Twilio-Request-Id': 'RQe13f5abdede22f7d51accc575584d82d', 'Twilio-Request-Duration': '0.125', 'X-Home-Region': 'us1', 'X-Api-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'Accept, Authorization, Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since, Idempotency-Key, X-Pre-Auth-Context, X-Target-Region', 'Access-Control-Allow-Methods': 'GET, POST, PATCH, PUT, DELETE, OPTIONS', 'Access-Control-Expose-Headers': 'ETag, Twilio-Request-Id', 'Access-Control-Allow-Credentials': 'true', 'X-Shenanigans': 'none', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 02b87135ef4ebf435ae83274a19e0a76.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'BLR50-P3', 'X-Amz-Cf-Id': '86v3TB_eRcXG8A9y100MrvZPJLXi19M1d7PL0NFt0m0qilDY10oo5Q=='}
+INFO 2025-04-29 23:33:57,233 twilio_service Message sent to +918087825684, SID: SMe13f5abdede22f7d51accc575584d82d
+INFO 2025-04-29 23:33:57,234 order_service Order d2305b78-86eb-45ce-b8f8-c5c71431ac20 forwarded to central kitchen at +918087825684
+INFO 2025-04-29 23:33:57,234 basehttp "POST /test-whatsapp/ HTTP/1.1" 200 2681
+INFO 2025-04-30 16:01:09,890 autoreload Watching for file changes with StatReloader
+WARNING 2025-04-30 16:01:12,079 log Not Found: /
+WARNING 2025-04-30 16:01:12,080 basehttp "GET / HTTP/1.1" 404 3557
+WARNING 2025-04-30 16:01:12,137 log Not Found: /favicon.ico
+WARNING 2025-04-30 16:01:12,138 basehttp "GET /favicon.ico HTTP/1.1" 404 3608
+INFO 2025-04-30 16:01:16,949 basehttp "GET /dashboard HTTP/1.1" 301 0
+INFO 2025-04-30 16:01:16,984 basehttp "GET /dashboard/ HTTP/1.1" 200 17060
+INFO 2025-04-30 16:02:37,369 basehttp "GET /dashboard/ HTTP/1.1" 200 17168
+INFO 2025-04-30 16:03:00,176 basehttp "GET /dashboard/ HTTP/1.1" 200 17168
+INFO 2025-04-30 16:03:30,797 basehttp "GET /dashboard/ HTTP/1.1" 200 17158
+INFO 2025-04-30 16:03:43,873 basehttp "GET /dashboard/ HTTP/1.1" 200 17165
+INFO 2025-04-30 16:04:03,733 basehttp "GET /dashboard/ HTTP/1.1" 200 17168
+INFO 2025-04-30 16:04:13,846 basehttp "GET /dashboard/ HTTP/1.1" 200 17162
+INFO 2025-04-30 16:04:22,340 basehttp "GET /dashboard/ HTTP/1.1" 200 17170
+INFO 2025-04-30 16:04:43,394 basehttp "GET /dashboard/ HTTP/1.1" 200 16272
+INFO 2025-04-30 16:04:56,621 basehttp "GET /order/d2305b78-86eb-45ce-b8f8-c5c71431ac20/ HTTP/1.1" 200 4541
+INFO 2025-04-30 16:04:59,159 basehttp "GET /dashboard/ HTTP/1.1" 200 16272
+INFO 2025-04-30 16:04:59,863 basehttp "GET /order/d2305b78-86eb-45ce-b8f8-c5c71431ac20/ HTTP/1.1" 200 4541
+INFO 2025-04-30 16:05:01,343 basehttp "GET /dashboard/ HTTP/1.1" 200 16272
+INFO 2025-04-30 16:05:06,726 basehttp "GET /order/e9f08e99-2ff5-43c3-a8b9-09c18d66e195/ HTTP/1.1" 200 4541
+INFO 2025-04-30 16:05:09,699 basehttp "GET /dashboard/ HTTP/1.1" 200 16272
+INFO 2025-04-30 16:08:08,853 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-30 16:08:09,289 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:08:56,390 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-30 16:08:56,722 autoreload Watching for file changes with StatReloader
+WARNING 2025-04-30 16:08:58,636 log Not Found: /
+WARNING 2025-04-30 16:08:58,637 basehttp "GET / HTTP/1.1" 404 3708
+WARNING 2025-04-30 16:09:00,501 log Not Found: /
+WARNING 2025-04-30 16:09:00,501 basehttp "GET / HTTP/1.1" 404 3708
+INFO 2025-04-30 16:09:06,041 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-30 16:09:06,505 autoreload Watching for file changes with StatReloader
+ERROR 2025-04-30 16:09:07,032 log Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 15, in home
+    return render(request,'home.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: home.html
+ERROR 2025-04-30 16:09:07,034 basehttp "GET / HTTP/1.1" 500 82177
+INFO 2025-04-30 16:09:16,777 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:09:17,231 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:09:18,302 basehttp "GET / HTTP/1.1" 200 4990
+INFO 2025-04-30 16:11:54,542 basehttp "GET / HTTP/1.1" 200 4990
+ERROR 2025-04-30 16:11:58,557 log Internal Server Error: /dashboard/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 502, in parse
+    compile_func = self.tags[command]
+                   ~~~~~~~~~^^^^^^^^^
+KeyError: 'extend'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 48, in dashboard
+    return render(request, 'order/dashboard.html', {'orders': orders})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\backends\django.py", line 33, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 196, in compile_nodelist
+    return parser.parse()
+           ^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 504, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 565, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 1: 'extend'. Did you forget to register or load this tag?
+ERROR 2025-04-30 16:11:58,571 basehttp "GET /dashboard/ HTTP/1.1" 500 151496
+ERROR 2025-04-30 16:12:23,840 log Internal Server Error: /dashboard/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 502, in parse
+    compile_func = self.tags[command]
+                   ~~~~~~~~~^^^^^^^^^
+KeyError: 'extend'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 48, in dashboard
+    return render(request, 'order/dashboard.html', {'orders': orders})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\backends\django.py", line 33, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 196, in compile_nodelist
+    return parser.parse()
+           ^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 504, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 565, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 2: 'extend'. Did you forget to register or load this tag?
+ERROR 2025-04-30 16:12:23,842 basehttp "GET /dashboard/ HTTP/1.1" 500 152958
+ERROR 2025-04-30 16:12:37,519 log Internal Server Error: /dashboard/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 48, in dashboard
+    return render(request, 'order/dashboard.html', {'orders': orders})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\backends\django.py", line 33, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 196, in compile_nodelist
+    return parser.parse()
+           ^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 511, in parse
+    self.extend_nodelist(nodelist, compiled_result, token)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 528, in extend_nodelist
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: <ExtendsNode: extends 'home.html'> must be the first tag in the template.
+ERROR 2025-04-30 16:12:37,524 basehttp "GET /dashboard/ HTTP/1.1" 500 139172
+ERROR 2025-04-30 16:13:13,976 log Internal Server Error: /dashboard/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 502, in parse
+    compile_func = self.tags[command]
+                   ~~~~~~~~~^^^^^^^^^
+KeyError: 'extend'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 48, in dashboard
+    return render(request, 'order/dashboard.html', {'orders': orders})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\backends\django.py", line 33, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 196, in compile_nodelist
+    return parser.parse()
+           ^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 504, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 565, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 2: 'extend'. Did you forget to register or load this tag?
+ERROR 2025-04-30 16:13:13,982 basehttp "GET /dashboard/ HTTP/1.1" 500 152970
+ERROR 2025-04-30 16:13:32,573 log Internal Server Error: /dashboard/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 48, in dashboard
+    return render(request, 'order/dashboard.html', {'orders': orders})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\backends\django.py", line 33, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 196, in compile_nodelist
+    return parser.parse()
+           ^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 511, in parse
+    self.extend_nodelist(nodelist, compiled_result, token)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 528, in extend_nodelist
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: <ExtendsNode: extends 'order/home.html'> must be the first tag in the template.
+ERROR 2025-04-30 16:13:32,575 basehttp "GET /dashboard/ HTTP/1.1" 500 139232
+INFO 2025-04-30 16:13:53,530 basehttp "GET /dashboard/ HTTP/1.1" 200 16437
+INFO 2025-04-30 16:16:25,994 basehttp "GET /dashboard/ HTTP/1.1" 200 5347
+INFO 2025-04-30 16:17:39,151 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:17:39,785 autoreload Watching for file changes with StatReloader
+ERROR 2025-04-30 16:17:42,552 log Internal Server Error: /dashboard/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 54, in dashboard
+    delivery_date = localtime(order.delivery_date).date()  # Get only date part (no time)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\utils\timezone.py", line 182, in localtime
+    if is_naive(value):
+       ^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\utils\timezone.py", line 234, in is_naive
+    return value.utcoffset() is None
+           ^^^^^^^^^^^^^^^
+AttributeError: 'datetime.date' object has no attribute 'utcoffset'
+ERROR 2025-04-30 16:17:42,553 basehttp "GET /dashboard/ HTTP/1.1" 500 76258
+INFO 2025-04-30 16:18:33,950 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:18:34,361 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:18:38,186 basehttp "GET /dashboard/ HTTP/1.1" 200 15742
+INFO 2025-04-30 16:19:52,613 basehttp "GET /dashboard/ HTTP/1.1" 200 12726
+INFO 2025-04-30 16:21:01,825 basehttp "GET /dashboard/ HTTP/1.1" 200 14132
+INFO 2025-04-30 16:22:13,918 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:22:14,424 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:22:21,247 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-30 16:22:21,629 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:22:37,891 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-30 16:22:38,284 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:22:45,038 basehttp "GET /order_history/ HTTP/1.1" 200 0
+WARNING 2025-04-30 16:23:01,529 log Not Found: /dashboard/
+WARNING 2025-04-30 16:23:01,533 basehttp "GET /dashboard/ HTTP/1.1" 404 3756
+WARNING 2025-04-30 16:23:02,129 log Not Found: /dashboard/
+WARNING 2025-04-30 16:23:02,129 basehttp "GET /dashboard/ HTTP/1.1" 404 3756
+INFO 2025-04-30 16:23:07,006 basehttp "GET /order_history/ HTTP/1.1" 200 0
+INFO 2025-04-30 16:23:30,647 basehttp "GET /order_history/ HTTP/1.1" 200 14132
+INFO 2025-04-30 16:23:47,291 basehttp "GET /order/c80d3ca5-858d-42f8-96f5-cb5b1c671aab/ HTTP/1.1" 200 4545
+INFO 2025-04-30 16:26:39,766 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-30 16:26:40,212 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:27:01,574 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:27:01,970 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:27:21,651 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-30 16:27:22,108 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:27:36,406 basehttp "GET /add-vendor/ HTTP/1.1" 200 6633
+INFO 2025-04-30 16:27:56,166 basehttp "POST /add-vendor/ HTTP/1.1" 302 0
+INFO 2025-04-30 16:27:56,170 basehttp "GET /add-vendor/ HTTP/1.1" 200 6718
+INFO 2025-04-30 16:27:58,697 basehttp "GET /add-vendor/ HTTP/1.1" 200 6633
+INFO 2025-04-30 16:28:01,259 basehttp "GET /admin/ HTTP/1.1" 200 9313
+INFO 2025-04-30 16:28:01,282 basehttp "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:01,282 basehttp "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:01,284 basehttp "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:01,295 basehttp "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:01,306 basehttp "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:01,307 basehttp "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:01,307 basehttp "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:01,315 basehttp "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:01,315 basehttp "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:04,286 basehttp "GET /admin/order/vendor/ HTTP/1.1" 200 12809
+INFO 2025-04-30 16:28:04,304 basehttp "GET /static/admin/css/changelists.css HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:04,309 basehttp "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:04,310 basehttp "GET /static/admin/js/actions.js HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:04,314 basehttp "GET /static/admin/js/prepopulate.js HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:04,314 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-04-30 16:28:04,314 basehttp "GET /static/admin/js/urlify.js HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:04,315 basehttp "GET /static/admin/js/jquery.init.js HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:04,316 basehttp "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:04,316 basehttp "GET /static/admin/js/core.js HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:04,321 basehttp "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:04,327 basehttp "GET /static/admin/js/filters.js HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:04,327 basehttp "GET /static/admin/img/search.svg HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:04,332 basehttp "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 304 0
+INFO 2025-04-30 16:28:04,332 basehttp "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 304 0
+INFO 2025-04-30 16:30:25,798 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-30 16:30:26,323 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:30:52,407 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:30:52,861 autoreload Watching for file changes with StatReloader
+WARNING 2025-04-30 16:31:09,450 log Bad Request: /add-vendor/
+WARNING 2025-04-30 16:31:09,451 basehttp "GET /add-vendor/ HTTP/1.1" 400 28
+ERROR 2025-04-30 16:31:37,134 log Internal Server Error: /vendors/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 78, in vendor_list
+    return render(request, 'order/vendor_list.html', {'vendors': vendors})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: order/vendor_list.html
+ERROR 2025-04-30 16:31:37,136 basehttp "GET /vendors/ HTTP/1.1" 500 83280
+INFO 2025-04-30 16:32:11,906 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:32:12,341 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:32:14,434 basehttp "GET /vendors/ HTTP/1.1" 200 9239
+INFO 2025-04-30 16:32:27,752 basehttp "POST /add-vendor/ HTTP/1.1" 200 240
+INFO 2025-04-30 16:32:32,925 basehttp "GET /vendors/ HTTP/1.1" 200 9488
+INFO 2025-04-30 16:32:43,340 basehttp "GET /vendors/ HTTP/1.1" 200 9488
+INFO 2025-04-30 16:32:43,593 basehttp "GET /vendors/ HTTP/1.1" 200 9488
+INFO 2025-04-30 16:32:54,625 basehttp "POST /add-vendor/ HTTP/1.1" 200 281
+INFO 2025-04-30 16:33:37,044 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:33:37,516 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:33:38,211 basehttp "GET /vendors/ HTTP/1.1" 200 9778
+ERROR 2025-04-30 16:33:43,396 log Internal Server Error: /add-vendor/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 88, in add_vendor
+    vendor = Vendor.objects.create(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 822, in save
+    self.save_base(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 909, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1067, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1108, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1823, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+ERROR 2025-04-30 16:33:43,410 basehttp "POST /add-vendor/ HTTP/1.1" 500 163448
+ERROR 2025-04-30 16:33:47,240 log Internal Server Error: /add-vendor/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 88, in add_vendor
+    vendor = Vendor.objects.create(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 822, in save
+    self.save_base(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 909, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1067, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1108, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1823, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+ERROR 2025-04-30 16:33:47,245 basehttp "POST /add-vendor/ HTTP/1.1" 500 163448
+INFO 2025-04-30 16:34:01,762 basehttp "GET /vendors/ HTTP/1.1" 200 9778
+INFO 2025-04-30 16:34:01,948 basehttp "GET /vendors/ HTTP/1.1" 200 9778
+ERROR 2025-04-30 16:34:09,470 log Internal Server Error: /add-vendor/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 88, in add_vendor
+    vendor = Vendor.objects.create(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 822, in save
+    self.save_base(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 909, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1067, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1108, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1823, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+ERROR 2025-04-30 16:34:09,475 basehttp "POST /add-vendor/ HTTP/1.1" 500 164337
+INFO 2025-04-30 16:34:14,568 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:34:15,017 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:34:17,106 basehttp "GET /vendors/ HTTP/1.1" 200 9778
+ERROR 2025-04-30 16:34:21,829 log Internal Server Error: /add-vendor/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 88, in add_vendor
+    vendor = Vendor.objects.create(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 822, in save
+    self.save_base(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 909, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1067, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1108, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1823, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+ERROR 2025-04-30 16:34:21,834 basehttp "POST /add-vendor/ HTTP/1.1" 500 163448
+INFO 2025-04-30 16:34:42,577 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:34:43,018 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:34:43,498 basehttp "GET /vendors/ HTTP/1.1" 200 9778
+INFO 2025-04-30 16:34:43,677 basehttp "GET /vendors/ HTTP/1.1" 200 9778
+ERROR 2025-04-30 16:34:52,808 log Internal Server Error: /add-vendor/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 88, in add_vendor
+    vendor = Vendor.objects.create(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 822, in save
+    self.save_base(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 909, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1067, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1108, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1823, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+ERROR 2025-04-30 16:34:52,819 basehttp "POST /add-vendor/ HTTP/1.1" 500 163508
+INFO 2025-04-30 16:35:08,301 basehttp "POST /add-vendor/ HTTP/1.1" 200 240
+INFO 2025-04-30 16:35:15,174 basehttp "GET /vendors/ HTTP/1.1" 200 10027
+ERROR 2025-04-30 16:35:22,478 log Internal Server Error: /add-vendor/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 88, in add_vendor
+    vendor = Vendor.objects.create(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 822, in save
+    self.save_base(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 909, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1067, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1108, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1823, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+ERROR 2025-04-30 16:35:22,485 basehttp "POST /add-vendor/ HTTP/1.1" 500 163546
+ERROR 2025-04-30 16:35:32,541 log Internal Server Error: /add-vendor/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 88, in add_vendor
+    vendor = Vendor.objects.create(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 822, in save
+    self.save_base(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 909, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1067, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1108, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1823, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+ERROR 2025-04-30 16:35:32,543 basehttp "POST /add-vendor/ HTTP/1.1" 500 163666
+ERROR 2025-04-30 16:35:49,565 log Internal Server Error: /add-vendor/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 88, in add_vendor
+    vendor = Vendor.objects.create(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 822, in save
+    self.save_base(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 909, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1067, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1108, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1823, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+ERROR 2025-04-30 16:35:49,585 basehttp "POST /add-vendor/ HTTP/1.1" 500 163686
+ERROR 2025-04-30 16:35:58,174 log Internal Server Error: /add-vendor/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 88, in add_vendor
+    vendor = Vendor.objects.create(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 822, in save
+    self.save_base(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 909, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1067, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\base.py", line 1108, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\models\sql\compiler.py", line 1823, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+ERROR 2025-04-30 16:35:58,188 basehttp "POST /add-vendor/ HTTP/1.1" 500 163626
+INFO 2025-04-30 16:38:23,688 basehttp "GET /vendors/ HTTP/1.1" 200 10091
+INFO 2025-04-30 16:38:24,878 basehttp "GET /vendors/ HTTP/1.1" 200 10091
+WARNING 2025-04-30 16:38:25,854 log Not Found: /dashboard/
+WARNING 2025-04-30 16:38:25,855 basehttp "GET /dashboard/ HTTP/1.1" 404 3921
+WARNING 2025-04-30 16:38:30,076 log Not Found: /dashboard/
+WARNING 2025-04-30 16:38:30,077 basehttp "GET /dashboard/ HTTP/1.1" 404 3921
+INFO 2025-04-30 16:39:43,214 basehttp "GET /vendors/ HTTP/1.1" 200 10220
+INFO 2025-04-30 16:39:44,434 basehttp "GET /vendors HTTP/1.1" 301 0
+INFO 2025-04-30 16:39:44,439 basehttp "GET /vendors/ HTTP/1.1" 200 10220
+WARNING 2025-04-30 16:39:47,232 log Not Found: /dashboard/
+WARNING 2025-04-30 16:39:47,233 basehttp "GET /dashboard/ HTTP/1.1" 404 3921
+WARNING 2025-04-30 16:40:14,641 log Not Found: /dashboard/
+WARNING 2025-04-30 16:40:14,642 basehttp "GET /dashboard/ HTTP/1.1" 404 3921
+INFO 2025-04-30 16:40:16,560 basehttp "GET /vendors/ HTTP/1.1" 200 10224
+WARNING 2025-04-30 16:40:17,748 log Not Found: /vendors/order_history/
+WARNING 2025-04-30 16:40:17,749 basehttp "GET /vendors/order_history/ HTTP/1.1" 404 3957
+INFO 2025-04-30 16:40:20,637 basehttp "GET /vendors/ HTTP/1.1" 200 10224
+INFO 2025-04-30 16:40:34,496 basehttp "GET /vendors/ HTTP/1.1" 200 10224
+INFO 2025-04-30 16:40:36,181 basehttp "GET /order_history HTTP/1.1" 301 0
+INFO 2025-04-30 16:40:36,202 basehttp "GET /order_history/ HTTP/1.1" 200 14329
+INFO 2025-04-30 16:40:38,750 basehttp "GET /order_history/ HTTP/1.1" 200 14329
+INFO 2025-04-30 16:40:39,411 basehttp "GET /vendors/ HTTP/1.1" 200 10224
+INFO 2025-04-30 16:40:40,581 basehttp "GET /order_history/ HTTP/1.1" 200 14329
+INFO 2025-04-30 16:40:41,558 basehttp "GET /vendors/ HTTP/1.1" 200 10224
+WARNING 2025-04-30 16:41:13,309 log Not Found: /dashboard/
+WARNING 2025-04-30 16:41:13,309 basehttp "GET /dashboard/ HTTP/1.1" 404 3921
+INFO 2025-04-30 16:43:06,702 basehttp "GET /vendors/ HTTP/1.1" 200 10224
+WARNING 2025-04-30 16:43:08,827 log Not Found: /dashboard/
+WARNING 2025-04-30 16:43:08,828 basehttp "GET /dashboard/ HTTP/1.1" 404 3921
+INFO 2025-04-30 16:45:46,692 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-30 16:45:47,082 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:46:05,932 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:46:06,376 autoreload Watching for file changes with StatReloader
+ERROR 2025-04-30 16:46:46,599 log Internal Server Error: /hotels/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 301, in hotel_list
+    return render(request, 'hotel_list.html', {'hotels': hotels})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: hotel_list.html
+ERROR 2025-04-30 16:46:46,604 basehttp "GET /hotels/ HTTP/1.1" 500 82858
+INFO 2025-04-30 16:46:56,303 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:46:56,757 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:46:57,522 basehttp "GET /hotels/ HTTP/1.1" 200 3431
+ERROR 2025-04-30 16:49:17,284 log Internal Server Error: /hotels/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 502, in parse
+    compile_func = self.tags[command]
+                   ~~~~~~~~~^^^^^^^^^
+KeyError: 'extend'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 301, in hotel_list
+    return render(request, 'order/hotel_list.html', {'hotels': hotels})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\backends\django.py", line 33, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 196, in compile_nodelist
+    return parser.parse()
+           ^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 504, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 565, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 1: 'extend'. Did you forget to register or load this tag?
+ERROR 2025-04-30 16:49:17,284 basehttp "GET /hotels/ HTTP/1.1" 500 151802
+ERROR 2025-04-30 16:49:28,830 log Internal Server Error: /hotels/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader_tags.py", line 134, in render
+    compiled_parent = self.get_parent(context)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader_tags.py", line 131, in get_parent
+    return self.find_template(parent, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader_tags.py", line 109, in find_template
+    template, origin = context.template.engine.find_template(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\engine.py", line 163, in find_template
+    raise TemplateDoesNotExist(name, tried=tried)
+django.template.exceptions.TemplateDoesNotExist: home.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 301, in hotel_list
+    return render(request, 'order/hotel_list.html', {'hotels': hotels})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\backends\django.py", line 63, in render
+    reraise(exc, self.backend)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\backends\django.py", line 84, in reraise
+    raise new from exc
+django.template.exceptions.TemplateDoesNotExist: home.html
+ERROR 2025-04-30 16:49:28,830 basehttp "GET /hotels/ HTTP/1.1" 500 133709
+INFO 2025-04-30 16:49:44,203 basehttp "GET /hotels/ HTTP/1.1" 200 8353
+INFO 2025-04-30 16:50:47,765 basehttp "GET /hotels/ HTTP/1.1" 200 9097
+WARNING 2025-04-30 16:50:58,481 log Not Found: /dashboard/
+WARNING 2025-04-30 16:50:58,482 basehttp "GET /dashboard/ HTTP/1.1" 404 4269
+INFO 2025-04-30 16:52:05,285 basehttp "GET /vendors/ HTTP/1.1" 200 10224
+INFO 2025-04-30 16:52:14,203 basehttp "GET /order_history/ HTTP/1.1" 200 14329
+INFO 2025-04-30 16:52:17,935 basehttp "GET /vendors/ HTTP/1.1" 200 10224
+WARNING 2025-04-30 16:52:20,243 log Not Found: /dashboard/
+WARNING 2025-04-30 16:52:20,244 basehttp "GET /dashboard/ HTTP/1.1" 404 4269
+INFO 2025-04-30 16:52:50,028 basehttp "GET /vendors/ HTTP/1.1" 200 10221
+INFO 2025-04-30 16:52:50,840 basehttp "GET /hotels HTTP/1.1" 301 0
+INFO 2025-04-30 16:52:50,847 basehttp "GET /hotels/ HTTP/1.1" 200 9094
+INFO 2025-04-30 16:55:03,148 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:55:03,607 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:55:12,698 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-30 16:55:13,147 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:55:31,161 basehttp "GET /dashboard/ HTTP/1.1" 200 8447
+INFO 2025-04-30 16:56:41,188 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:56:41,660 autoreload Watching for file changes with StatReloader
+ERROR 2025-04-30 16:56:59,358 log Internal Server Error: /dashboard/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 374, in dashboard
+    return render(request, 'dashboard/dashboard.html', context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: dashboard/dashboard.html
+ERROR 2025-04-30 16:56:59,363 basehttp "GET /dashboard/ HTTP/1.1" 500 86158
+ERROR 2025-04-30 16:56:59,718 log Internal Server Error: /dashboard/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 374, in dashboard
+    return render(request, 'dashboard/dashboard.html', context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: dashboard/dashboard.html
+ERROR 2025-04-30 16:56:59,727 basehttp "GET /dashboard/ HTTP/1.1" 500 86158
+INFO 2025-04-30 16:57:10,481 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:57:10,889 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:57:11,592 basehttp "GET /dashboard/ HTTP/1.1" 200 4147
+INFO 2025-04-30 16:58:07,212 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-30 16:58:07,668 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:58:13,948 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-04-30 16:58:22,667 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-30 16:58:23,091 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:58:23,820 basehttp "GET / HTTP/1.1" 200 4147
+INFO 2025-04-30 16:58:33,324 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-04-30 16:58:33,740 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:58:45,564 basehttp "GET /dashboard/ HTTP/1.1" 200 8389
+INFO 2025-04-30 16:59:02,248 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-04-30 16:59:02,635 autoreload Watching for file changes with StatReloader
+INFO 2025-04-30 16:59:04,460 basehttp "GET /dashboard/ HTTP/1.1" 200 8447
+INFO 2025-04-30 17:00:03,292 basehttp "GET /dashboard/ HTTP/1.1" 200 8842
+INFO 2025-04-30 17:01:50,970 basehttp "GET /dashboard/ HTTP/1.1" 200 9087
+INFO 2025-04-30 17:02:21,491 basehttp "GET /dashboard/ HTTP/1.1" 200 9096
+INFO 2025-04-30 17:02:36,073 basehttp "GET /dashboard/ HTTP/1.1" 200 9096
+INFO 2025-05-17 00:01:03,359 autoreload Watching for file changes with StatReloader
+INFO 2025-05-17 00:01:11,229 basehttp "GET / HTTP/1.1" 200 5184
+WARNING 2025-05-17 00:01:11,835 log Not Found: /favicon.ico
+WARNING 2025-05-17 00:01:11,836 basehttp "GET /favicon.ico HTTP/1.1" 404 4447
+INFO 2025-05-17 00:01:14,105 basehttp "GET /order_history HTTP/1.1" 301 0
+INFO 2025-05-17 00:01:14,134 basehttp "GET /order_history/ HTTP/1.1" 200 14326
+INFO 2025-05-17 12:14:38,260 autoreload Watching for file changes with StatReloader
+INFO 2025-05-17 12:17:02,512 basehttp "GET / HTTP/1.1" 200 5184
+WARNING 2025-05-17 12:17:03,343 log Not Found: /favicon.ico
+WARNING 2025-05-17 12:17:03,344 basehttp "GET /favicon.ico HTTP/1.1" 404 4447
+INFO 2025-05-17 12:17:04,489 basehttp "GET /order_history HTTP/1.1" 301 0
+INFO 2025-05-17 12:17:04,533 basehttp "GET /order_history/ HTTP/1.1" 200 14326
+INFO 2025-05-17 12:18:14,214 basehttp "GET /order_history/ HTTP/1.1" 200 14618
+INFO 2025-05-17 12:19:45,484 basehttp "GET /order_history/ HTTP/1.1" 200 14692
+INFO 2025-05-17 12:43:31,817 autoreload D:\github\whatsapp-food-ordering-system\food\order\services\twilio_service.py changed, reloading.
+INFO 2025-05-17 12:43:32,536 autoreload Watching for file changes with StatReloader
+INFO 2025-05-17 12:43:36,437 autoreload D:\github\whatsapp-food-ordering-system\food\order\services\twilio_service.py changed, reloading.
+INFO 2025-05-17 12:43:36,833 autoreload Watching for file changes with StatReloader
+INFO 2025-05-17 12:45:33,312 autoreload D:\github\whatsapp-food-ordering-system\food\order\models.py changed, reloading.
+INFO 2025-05-17 12:45:33,702 autoreload Watching for file changes with StatReloader
+INFO 2025-05-17 12:52:10,434 autoreload Watching for file changes with StatReloader
+INFO 2025-05-17 13:03:29,916 basehttp "GET /order_history/ HTTP/1.1" 200 14692
+INFO 2025-05-17 13:03:30,086 basehttp "GET /order_history/ HTTP/1.1" 200 14692
+INFO 2025-05-17 13:03:30,848 basehttp "GET /order_history/ HTTP/1.1" 200 14692
+INFO 2025-05-17 13:03:31,044 basehttp "GET /order_history/ HTTP/1.1" 200 14692
+INFO 2025-05-17 13:29:16,449 autoreload D:\github\whatsapp-food-ordering-system\food\order\views.py changed, reloading.
+INFO 2025-05-17 13:29:16,918 autoreload Watching for file changes with StatReloader
+INFO 2025-05-17 13:31:23,922 autoreload D:\github\whatsapp-food-ordering-system\food\order\urls.py changed, reloading.
+INFO 2025-05-17 13:31:24,336 autoreload Watching for file changes with StatReloader
+ERROR 2025-05-17 13:32:29,349 log Internal Server Error: /order_history/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\smartif.py", line 180, in translate_token
+    op = OPERATORS[token]
+         ~~~~~~~~~^^^^^^^
+KeyError: 'orders|filter_unsent_orders'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\github\whatsapp-food-ordering-system\food\order\views.py", line 59, in order_history
+    return render(request, 'order/order_history.html', {
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\backends\django.py", line 33, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 196, in compile_nodelist
+    return parser.parse()
+           ^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader_tags.py", line 295, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\loader_tags.py", line 234, in do_block
+    nodelist = parser.parse(("endblock",))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\defaulttags.py", line 861, in do_for
+    nodelist_loop = parser.parse(
+                    ^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 510, in parse
+    raise self.error(token, e)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 508, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\defaulttags.py", line 960, in do_if
+    condition = TemplateIfParser(parser, bits).parse()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\defaulttags.py", line 893, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\smartif.py", line 171, in __init__
+    mapped_tokens.append(self.translate_token(token))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\smartif.py", line 182, in translate_token
+    return self.create_var(token)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\defaulttags.py", line 896, in create_var
+    return TemplateLiteral(self.template_parser.compile_filter(value), value)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 597, in compile_filter
+    return FilterExpression(token, self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 693, in __init__
+    filter_func = parser.find_filter(filter_name)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python311\Lib\site-packages\django\template\base.py", line 603, in find_filter
+    raise TemplateSyntaxError("Invalid filter: '%s'" % filter_name)
+django.template.exceptions.TemplateSyntaxError: Invalid filter: 'filter_unsent_orders'
+ERROR 2025-05-17 13:32:29,368 basehttp "GET /order_history/ HTTP/1.1" 500 299252
+INFO 2025-05-17 13:34:50,725 autoreload Watching for file changes with StatReloader
+INFO 2025-05-17 13:34:52,469 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-05-17 13:34:54,645 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 19:16:52,936 autoreload Watching for file changes with StatReloader
+INFO 2025-09-29 19:19:14,926 autoreload Watching for file changes with StatReloader
+INFO 2025-09-29 19:19:17,551 basehttp "GET / HTTP/1.1" 200 5184
+WARNING 2025-09-29 19:19:18,332 log Not Found: /favicon.ico
+WARNING 2025-09-29 19:19:18,333 basehttp "GET /favicon.ico HTTP/1.1" 404 5073
+INFO 2025-09-29 19:19:19,275 basehttp "GET /order_history HTTP/1.1" 301 0
+INFO 2025-09-29 19:19:19,362 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 19:19:21,307 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 19:19:38,732 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 19:19:45,671 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 19:19:45,818 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 19:20:32,403 autoreload D:\projects\whatsapp-food-ordering-system-main\food\order\services\gemini_service.py changed, reloading.
+INFO 2025-09-29 19:20:33,058 autoreload Watching for file changes with StatReloader
+INFO 2025-09-29 19:20:35,582 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-29 19:20:37,160 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 19:20:37,858 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 19:21:07,812 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 19:21:21,410 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 19:21:22,913 basehttp "GET /vendors HTTP/1.1" 301 0
+INFO 2025-09-29 19:21:22,919 basehttp "GET /vendors/ HTTP/1.1" 200 10221
+ERROR 2025-09-29 19:21:27,958 log Internal Server Error: /add-vendor/
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+sqlite3.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\projects\whatsapp-food-ordering-system-main\food\order\views.py", line 88, in add_vendor
+    vendor = Vendor.objects.create(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 822, in save
+    self.save_base(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 909, in save_base
+    updated = self._save_table(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 1067, in _save_table
+    results = self._do_insert(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 1108, in _do_insert
+    return manager._insert(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\sql\compiler.py", line 1823, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\suyash s. palkar\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 329, in execute
+    return super().execute(query, params)
+django.db.utils.IntegrityError: UNIQUE constraint failed: order_vendor.phone_number
+ERROR 2025-09-29 19:21:27,960 basehttp "POST /add-vendor/ HTTP/1.1" 500 163130
+INFO 2025-09-29 19:21:44,268 basehttp "POST /add-vendor/ HTTP/1.1" 200 235
+INFO 2025-09-29 19:21:46,568 basehttp "GET /vendors/ HTTP/1.1" 200 10465
+INFO 2025-09-29 19:22:49,564 autoreload D:\projects\whatsapp-food-ordering-system-main\food\food\settings.py changed, reloading.
+INFO 2025-09-29 19:22:50,180 autoreload Watching for file changes with StatReloader
+INFO 2025-09-29 19:22:57,767 autoreload D:\projects\whatsapp-food-ordering-system-main\food\food\settings.py changed, reloading.
+INFO 2025-09-29 19:22:58,348 autoreload Watching for file changes with StatReloader
+INFO 2025-09-29 19:24:11,589 autoreload D:\projects\whatsapp-food-ordering-system-main\food\food\settings.py changed, reloading.
+INFO 2025-09-29 19:24:12,104 autoreload Watching for file changes with StatReloader
+INFO 2025-09-29 19:24:18,583 autoreload Watching for file changes with StatReloader
+INFO 2025-09-29 19:24:20,479 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-29 19:24:22,255 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-29 19:24:23,099 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 19:24:24,613 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 19:24:24,766 basehttp "GET /order_history/ HTTP/1.1" 200 14694

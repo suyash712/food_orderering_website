@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test WhatsApp Order Processing</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-md-8 offset-md-2">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Test WhatsApp Order Processing</h3>
+                    </div>
+                    <div class="card-body">
+                        <form method="post">
+                            {% csrf_token %}
+                            
+                            <div class="mb-3">
+                                <label for="from" class="form-label">Vendor's Phone Number</label>
+                                <select name="From" id="from" class="form-select" required>
+                                    <option value="">Select a vendor</option>
+                                    {% for vendor in vendors %}
+                                        <option value="{{ vendor.phone_number }}">{{ vendor.name }} ({{ vendor.phone_number }})</option>
+                                    {% endfor %}
+                                </select>
+                                <div class="form-text">Select a registered vendor from the dropdown</div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="body" class="form-label">WhatsApp Message</label>
+                                <textarea name="Body" id="body" class="form-control" rows="3" required>I need 2 plates of idli for tomorrow</textarea>
+                                <div class="form-text">Enter a message like a vendor would send via WhatsApp</div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">Process Message</button>
+                        </form>
+                        
+                        {% if result %}
+                            <div class="alert {% if 'Success' in result %}alert-success{% else %}alert-danger{% endif %} mt-4">
+                                {{ result }}
+                            </div>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

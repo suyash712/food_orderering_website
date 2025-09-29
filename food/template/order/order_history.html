@@ -1,0 +1,147 @@
+{% extends 'order/home.html' %}
+{% load static %}
+{% block main %}
+
+<style>
+  /* Custom orange + white palette */
+  body {
+    background-color: #fefefe;
+  }
+
+  h1, h4 {
+    color: #ff6600;
+  }
+
+  .table thead {
+    background-color: #ff6600;
+    color: white;
+  }
+
+  .table tbody tr:hover {
+    background-color: #fff3e0;
+  }
+
+  .badge-status {
+    padding: 0.4em 0.7em;
+    border-radius: 0.5rem;
+    font-size: 0.85rem;
+  }
+
+  .badge-pending {
+    background-color: #ffa726;
+    color: white;
+  }
+
+  .badge-confirmed {
+    background-color: #ffb74d;
+    color: white;
+  }
+
+  .badge-preparing {
+    background-color: #fb8c00;
+    color: white;
+  }
+
+  .badge-ready {
+    background-color: #f57c00;
+    color: white;
+  }
+
+  .badge-delivered {
+    background-color: #ef6c00;
+    color: white;
+  }
+
+  .badge-cancelled {
+    background-color: #e65100;
+    color: white;
+  }
+
+  .btn-orange {
+    background-color: #ff6600;
+    color: white;
+  }
+
+  .btn-orange:hover {
+    background-color: #e65100;
+    color: white;
+  }
+
+  .date-heading {
+    border-left: 5px solid #ff6600;
+    padding-left: 10px;
+    margin-bottom: 0.5rem;
+  }
+
+</style>
+
+<div class="container mt-4">
+  <div class="row mb-4">
+    <div class="col">
+      <h1>Order Dashboard</h1>
+    </div>
+  </div>
+
+  {% if grouped_orders %}
+    {% for date, orders in grouped_orders.items %}
+      <div class="row mb-4">
+        <div class="col">
+          <div class="row">
+            
+          <h4 class="date-heading col">{{ date|date:"F d, Y" }}</h4>
+          <div class="col">
+           <button type="button" class="btn btn-primary">send order</button>
+          </div>
+          </div>
+          <div class="table-responsive">
+            <table class="table table-bordered table-hover align-middle">
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Vendor</th>
+                  <th>Status</th>
+                  <th>Delivery Date</th>
+                  <th>Items</th>
+                  <th>Created At</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for order in orders %}
+                <tr>
+                  <td>#{{ order.order_id|truncatechars:8 }}</td>
+                  <td>{{ order.vendor.name }}</td>
+                  <td>
+                    <span class="badge-status 
+                      {% if order.status == 'pending' %}badge-pending
+                      {% elif order.status == 'confirmed' %}badge-confirmed
+                      {% elif order.status == 'preparing' %}badge-preparing
+                      {% elif order.status == 'ready' %}badge-ready
+                      {% elif order.status == 'delivered' %}badge-delivered
+                      {% else %}badge-cancelled
+                      {% endif %}">
+                      {{ order.status|title }}
+                    </span>
+                  </td>
+                  <td>{{ order.delivery_date }}</td>
+                  <td>{{ order.items.count }}</td>
+                  <td>{{ order.created_at|date:"M d, Y H:i" }}</td>
+                  <td><a href="{% url 'order_detail' order.order_id %}" class="btn btn-sm btn-orange">View</a></td>
+                </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+
+        </div>
+      </div>
+    {% endfor %}
+  {% else %}
+    <div class="alert alert-warning">No orders found. When vendors send WhatsApp messages, they will appear here.</div>
+  {% endif %}
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+{% endblock %}
