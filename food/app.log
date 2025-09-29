@@ -2272,3 +2272,19 @@ INFO 2025-09-29 19:24:22,255 basehttp "GET / HTTP/1.1" 200 5184
 INFO 2025-09-29 19:24:23,099 basehttp "GET /order_history/ HTTP/1.1" 200 14694
 INFO 2025-09-29 19:24:24,613 basehttp "GET /order_history/ HTTP/1.1" 200 14694
 INFO 2025-09-29 19:24:24,766 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 20:11:05,185 autoreload Watching for file changes with StatReloader
+INFO 2025-09-29 20:11:08,218 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-29 20:11:11,745 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 20:11:13,205 basehttp "GET /dashboard HTTP/1.1" 301 0
+INFO 2025-09-29 20:11:13,213 basehttp "GET /dashboard/ HTTP/1.1" 200 9032
+INFO 2025-09-29 20:11:14,043 basehttp "GET /dashboard/ HTTP/1.1" 200 9032
+INFO 2025-09-29 20:11:26,578 basehttp "GET /dashboard/ HTTP/1.1" 200 9032
+INFO 2025-09-29 20:31:40,448 autoreload Watching for file changes with StatReloader
+INFO 2025-09-29 20:31:42,270 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-29 20:31:44,783 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-29 20:31:56,683 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-29 20:32:27,017 basehttp "GET /vendors HTTP/1.1" 301 0
+INFO 2025-09-29 20:32:27,046 basehttp "GET /vendors/ HTTP/1.1" 200 10465
+INFO 2025-09-29 20:32:43,327 basehttp "POST /add-vendor/ HTTP/1.1" 200 222
+INFO 2025-09-29 20:32:45,544 basehttp "GET /vendors/ HTTP/1.1" 200 10696
+INFO 2025-09-29 20:33:08,188 basehttp "GET /vendors/ HTTP/1.1" 200 10696
