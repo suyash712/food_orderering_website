@@ -22,9 +22,11 @@ urlpatterns = [
      path('hotels/', views.hotel_list, name='hotel_list'),
     path('add-hotel/', views.add_hotel, name='add_hotel'),
 
-     path('dashboard/', views.dashboard, name='dashboard'),
+    
 
       path('send-orders/<str:date>/', views.send_orders_to_kitchen, name='send_orders_to_kitchen'),
     path('download-pdf/<str:date>/', views.download_order_pdf, name='download_order_pdf'),
       path('get-hotels-for-item/<int:item_id>/', views.get_hotels_for_item, name='get_hotels_for_item'),
+
+       path('dashboard/', views.analytics_dashboard, name='analytics_dashboard'),
 ]

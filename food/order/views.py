@@ -16,30 +16,69 @@ def home(request):
 
 @csrf_exempt
 @require_POST
+@csrf_exempt
+@require_POST
 def twilio_webhook(request):
     """
     Webhook endpoint for Twilio to post WhatsApp messages
     """
+    print("\n" + "="*60)
+    print("TWILIO WEBHOOK RECEIVED")
+    print("="*60)
+    
     try:
+        # Log ALL POST data
+        print("Full POST data:")
+        for key, value in request.POST.items():
+            print(f"  {key}: {value}")
+        
         # Extract the message and number from Twilio request
         from_number = request.POST.get('From', '')
         message_body = request.POST.get('Body', '')
         
+        print(f"\nExtracted Data:")
+        print(f"  From: {from_number}")
+        print(f"  Body: {message_body}")
+        
         if not from_number or not message_body:
+            print("ERROR: Missing from_number or message_body")
+            logger.error("Missing parameters in Twilio webhook")
             return HttpResponse("Missing parameters", status=400)
         
+        # Import here to avoid circular imports
+        from .services.order_service import OrderService
+        print("\nInitializing OrderService...")
+        order_service = OrderService()
+        
         # Process the incoming message
+        print("Calling process_whatsapp_message...")
         order = order_service.process_whatsapp_message(from_number, message_body)
         
         if order:
-            return HttpResponse(f"Order created successfully: {order.order_id}")
+            print(f"\n✓ SUCCESS! Order created: {order.order_id}")
+            logger.info(f"Order created successfully: {order.order_id}")
+            
+            # Return a TwiML response
+            from twilio.twiml.messaging_response import MessagingResponse
+            response = MessagingResponse()
+            response.message(f"✅ Order #{order.order_id} received!")
+            return HttpResponse(str(response), content_type='text/xml')
         else:
-            return HttpResponse("Failed to create order", status=400)
+            print("\n✗ FAILED to create order")
+            logger.error("Failed to create order")
+            
+            # Return error TwiML response
+            from twilio.twiml.messaging_response import MessagingResponse
+            response = MessagingResponse()
+            response.message("❌ Could not process order. Please check format.")
+            return HttpResponse(str(response), content_type='text/xml')
             
     except Exception as e:
-        logger.error(f"Error in twilio webhook: {str(e)}")
+        print(f"\n✗ EXCEPTION: {str(e)}")
+        import traceback
+        print(traceback.format_exc())
+        logger.error(f"Error in twilio webhook: {str(e)}", exc_info=True)
         return HttpResponse("Server error", status=500)
-
 from collections import defaultdict
 
 def order_history(request):
@@ -540,3 +579,187 @@ def send_orders_to_kitchen(request, date):
         else:
             messages.error(request, error_message)
             return redirect('order_history')        
+        
+
+
+
+from django.shortcuts import render
+from .models import Vendor, Hotel, Order, OrderItem, FoodItem
+from django.db.models import Count, Sum, Avg, Q
+from django.db.models.functions import TruncMonth, TruncWeek, TruncDay
+from django.utils import timezone
+from datetime import timedelta
+import json
+
+def analytics_dashboard(request):
+    """Enhanced analytics dashboard with comprehensive order analysis"""
+    
+    # Get date range for filtering. If both dates provided, filter; otherwise show all-time.
+    date_from_str = request.GET.get('date_from') or ''
+    date_to_str = request.GET.get('date_to') or ''
+
+    if date_from_str and date_to_str:
+        # Filtered range
+        orders_qs = Order.objects.filter(delivery_date__range=[date_from_str, date_to_str])
+        order_items_qs = OrderItem.objects.filter(order__delivery_date__range=[date_from_str, date_to_str])
+        total_vendors = Vendor.objects.filter(orders__delivery_date__range=[date_from_str, date_to_str]).distinct().count()
+        total_hotels = Hotel.objects.filter(orderitem__order__delivery_date__range=[date_from_str, date_to_str]).distinct().count()
+        date_range_label = f"{date_from_str} to {date_to_str}"
+    else:
+        # All-time defaults
+        orders_qs = Order.objects.all()
+        order_items_qs = OrderItem.objects.all()
+        total_vendors = Vendor.objects.count()
+        total_hotels = Hotel.objects.count()
+        date_range_label = "All time"
+    
+    # ===== KPI METRICS =====
+    total_orders = orders_qs.count()
+    total_items_ordered = order_items_qs.aggregate(total=Sum('quantity'))['total'] or 0
+    
+    # Average order size
+    avg_items_per_order = order_items_qs.values('order').annotate(
+        total=Sum('quantity')
+    ).aggregate(avg=Avg('total'))['avg'] or 0
+    
+    # Orders by status
+    pending_orders = orders_qs.filter(status='pending').count()
+    completed_orders = orders_qs.filter(status='delivered').count()
+    
+    # ===== ORDERS OVER TIME =====
+    orders_by_day = (
+        orders_qs.annotate(day=TruncDay('created_at'))
+        .values('day')
+        .annotate(count=Count('id'))
+        .order_by('day')
+    )
+    orders_day_labels = [o['day'].strftime('%d %b') for o in orders_by_day]
+    orders_day_data = [o['count'] for o in orders_by_day]
+    
+    # Orders per month
+    orders_by_month = (
+        orders_qs.annotate(month=TruncMonth('created_at'))
+        .values('month')
+        .annotate(count=Count('id'))
+        .order_by('month')
+    )
+    orders_month_labels = [o['month'].strftime('%b %Y') for o in orders_by_month]
+    orders_month_data = [o['count'] for o in orders_by_month]
+
+    # ===== ORDER STATUS DISTRIBUTION =====
+    status_distribution = (
+        orders_qs.values('status')
+        .annotate(count=Count('id'))
+        .order_by('-count')
+    )
+    status_labels = [s['status'].replace('_', ' ').title() for s in status_distribution]
+    status_data = [s['count'] for s in status_distribution]
+
+    # ===== TOP FOOD ITEMS =====
+    top_items = (
+        order_items_qs.values('food_item__name')
+        .annotate(total_quantity=Sum('quantity'), order_count=Count('order', distinct=True))
+        .order_by('-total_quantity')[:10]
+    )
+    item_labels = [i['food_item__name'] for i in top_items]
+    item_data = [i['total_quantity'] for i in top_items]
+    item_order_counts = [i['order_count'] for i in top_items]
+
+    # ===== VENDOR PERFORMANCE =====
+    vendor_performance = (
+        orders_qs.values('vendor__name')
+        .annotate(
+            total_orders=Count('id'),
+            total_items=Sum('items__quantity')
+        )
+        .order_by('-total_orders')[:10]
+    )
+    vendor_labels = [v['vendor__name'] for v in vendor_performance]
+    vendor_orders = [v['total_orders'] for v in vendor_performance]
+    vendor_items = [v['total_items'] or 0 for v in vendor_performance]
+
+    # ===== HOTEL DEMAND =====
+    hotel_demand = (
+        order_items_qs.values('hotel__name')
+        .annotate(
+            total_items=Sum('quantity'),
+            order_count=Count('order', distinct=True)
+        )
+        .order_by('-total_items')[:10]
+    )
+    hotel_labels = [h['hotel__name'] for h in hotel_demand]
+    hotel_items = [h['total_items'] for h in hotel_demand]
+    hotel_orders = [h['order_count'] for h in hotel_demand]
+
+    # ===== FOOD ITEMS BY HOTEL =====
+    # Get distribution of which hotels order which items most
+    hotel_item_matrix = (
+        order_items_qs.values('hotel__name', 'food_item__name')
+        .annotate(total=Sum('quantity'))
+        .order_by('-total')[:20]
+    )
+
+    # ===== DELIVERY DATE ANALYSIS =====
+    upcoming_deliveries = (
+        Order.objects.filter(delivery_date__gte=timezone.now().date())
+        .values('delivery_date')
+        .annotate(count=Count('id'), total_items=Sum('items__quantity'))
+        .order_by('delivery_date')[:7]
+    )
+    delivery_labels = [d['delivery_date'].strftime('%d %b') for d in upcoming_deliveries]
+    delivery_counts = [d['count'] for d in upcoming_deliveries]
+    delivery_items = [d['total_items'] or 0 for d in upcoming_deliveries]
+
+    # ===== ORDER COMPLETION RATE =====
+    completion_rate = 0
+    if total_orders > 0:
+        completion_rate = round((completed_orders / total_orders) * 100, 1)
+
+    context = {
+        # KPIs
+        'total_orders': total_orders,
+        'total_vendors': total_vendors,
+        'total_hotels': total_hotels,
+        'total_items_ordered': total_items_ordered,
+        'avg_items_per_order': round(avg_items_per_order, 1),
+        'pending_orders': pending_orders,
+        'completed_orders': completed_orders,
+        'completion_rate': completion_rate,
+        
+        # Time series
+        'orders_day_labels': json.dumps(orders_day_labels),
+        'orders_day_data': json.dumps(orders_day_data),
+        'orders_month_labels': json.dumps(orders_month_labels),
+        'orders_month_data': json.dumps(orders_month_data),
+        
+        # Status
+        'status_labels': json.dumps(status_labels),
+        'status_data': json.dumps(status_data),
+        
+        # Food items
+        'item_labels': json.dumps(item_labels),
+        'item_data': json.dumps(item_data),
+        'item_order_counts': json.dumps(item_order_counts),
+        
+        # Vendors
+        'vendor_labels': json.dumps(vendor_labels),
+        'vendor_orders': json.dumps(vendor_orders),
+        'vendor_items': json.dumps(vendor_items),
+        
+        # Hotels
+        'hotel_labels': json.dumps(hotel_labels),
+        'hotel_items': json.dumps(hotel_items),
+        'hotel_orders': json.dumps(hotel_orders),
+        
+        # Deliveries
+        'delivery_labels': json.dumps(delivery_labels),
+        'delivery_counts': json.dumps(delivery_counts),
+        'delivery_items': json.dumps(delivery_items),
+        
+        # Filters
+        'date_from': date_from_str,
+        'date_to': date_to_str,
+        'date_range_label': date_range_label,
+    }
+    
+    return render(request, 'order/analytics_dashboard.html', context)        

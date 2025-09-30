@@ -2288,3 +2288,124 @@ INFO 2025-09-29 20:32:27,046 basehttp "GET /vendors/ HTTP/1.1" 200 10465
 INFO 2025-09-29 20:32:43,327 basehttp "POST /add-vendor/ HTTP/1.1" 200 222
 INFO 2025-09-29 20:32:45,544 basehttp "GET /vendors/ HTTP/1.1" 200 10696
 INFO 2025-09-29 20:33:08,188 basehttp "GET /vendors/ HTTP/1.1" 200 10696
+INFO 2025-09-29 20:40:23,187 autoreload D:\projects\whatsapp-food-ordering-system-main\food_orderering_website\food\order\views.py changed, reloading.
+INFO 2025-09-29 20:40:23,644 autoreload Watching for file changes with StatReloader
+INFO 2025-09-29 20:40:25,913 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-29 20:40:27,622 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 20:40:29,487 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 20:40:33,303 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 20:40:33,446 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 20:40:49,677 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 20:41:07,452 basehttp "GET /vendors/ HTTP/1.1" 200 10696
+INFO 2025-09-29 20:41:09,248 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 20:41:10,517 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 20:44:59,166 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+WARNING 2025-09-29 20:46:19,681 log Not Found: /webhook/twilio/'
+WARNING 2025-09-29 20:46:19,681 basehttp "GET /webhook/twilio/' HTTP/1.1" 404 5103
+WARNING 2025-09-29 20:46:22,643 log Method Not Allowed (GET): /webhook/twilio/
+WARNING 2025-09-29 20:46:22,648 basehttp "GET /webhook/twilio/ HTTP/1.1" 405 0
+WARNING 2025-09-29 20:46:23,839 log Method Not Allowed (GET): /webhook/twilio/
+WARNING 2025-09-29 20:46:23,842 basehttp "GET /webhook/twilio/ HTTP/1.1" 405 0
+INFO 2025-09-29 20:46:26,548 basehttp "GET /webhook/twilio HTTP/1.1" 301 0
+WARNING 2025-09-29 20:46:26,552 log Method Not Allowed (GET): /webhook/twilio/
+WARNING 2025-09-29 20:46:26,553 basehttp "GET /webhook/twilio/ HTTP/1.1" 405 0
+INFO 2025-09-29 23:40:19,581 autoreload D:\projects\whatsapp-food-ordering-system-main\food_orderering_website\food\food\settings.py changed, reloading.
+INFO 2025-09-29 23:40:21,874 autoreload Watching for file changes with StatReloader
+INFO 2025-09-29 23:40:27,235 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-29 23:40:28,725 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-29 23:40:28,980 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-29 23:40:29,110 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-29 23:40:29,250 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-29 23:40:30,039 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 23:40:52,933 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 23:41:07,031 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 23:41:07,369 basehttp "GET /vendors/ HTTP/1.1" 200 10696
+INFO 2025-09-29 23:41:08,730 basehttp "GET /vendors/ HTTP/1.1" 200 10696
+INFO 2025-09-29 23:41:33,840 basehttp "POST /add-vendor/ HTTP/1.1" 200 238
+INFO 2025-09-29 23:41:36,019 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-29 23:41:39,776 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-29 23:41:39,929 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-29 23:41:54,430 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-29 23:43:32,973 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 23:43:35,854 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-29 23:43:36,411 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-30 00:49:16,603 basehttp "GET /order/d4a1ca17-2dec-4f56-8503-af9017088537/ HTTP/1.1" 200 4537
+INFO 2025-09-30 00:49:23,788 basehttp "GET /dashboard/ HTTP/1.1" 200 9032
+INFO 2025-09-30 00:49:25,347 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-30 00:49:27,285 basehttp "GET /dashboard HTTP/1.1" 301 0
+INFO 2025-09-30 00:49:27,292 basehttp "GET /dashboard/ HTTP/1.1" 200 9032
+INFO 2025-09-30 00:49:28,837 basehttp "GET /hotels HTTP/1.1" 301 0
+INFO 2025-09-30 00:49:28,844 basehttp "GET /hotels/ HTTP/1.1" 200 9094
+INFO 2025-09-30 00:49:31,159 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-30 00:50:11,603 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-30 22:52:15,180 autoreload Watching for file changes with StatReloader
+INFO 2025-09-30 22:52:20,946 basehttp "GET / HTTP/1.1" 200 5184
+WARNING 2025-09-30 22:52:22,144 log Not Found: /favicon.ico
+WARNING 2025-09-30 22:52:22,145 basehttp "GET /favicon.ico HTTP/1.1" 404 5073
+INFO 2025-09-30 22:52:22,900 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-30 22:52:23,979 basehttp "GET /dashboard HTTP/1.1" 301 0
+INFO 2025-09-30 22:52:23,985 basehttp "GET /dashboard/ HTTP/1.1" 200 6295
+INFO 2025-09-30 22:52:41,271 autoreload D:\projects\whatsapp-food-ordering-system-main\food_orderering_website\food\order\views.py changed, reloading.
+INFO 2025-09-30 22:52:41,759 autoreload Watching for file changes with StatReloader
+INFO 2025-09-30 22:52:42,321 basehttp "GET /dashboard/ HTTP/1.1" 200 9032
+INFO 2025-09-30 22:54:38,218 basehttp "GET /dashboard/ HTTP/1.1" 200 13070
+INFO 2025-09-30 22:56:34,682 autoreload D:\projects\whatsapp-food-ordering-system-main\food_orderering_website\food\order\views.py changed, reloading.
+INFO 2025-09-30 22:56:35,125 autoreload Watching for file changes with StatReloader
+INFO 2025-09-30 22:57:07,984 autoreload D:\projects\whatsapp-food-ordering-system-main\food_orderering_website\food\order\urls.py changed, reloading.
+INFO 2025-09-30 22:57:08,395 autoreload Watching for file changes with StatReloader
+INFO 2025-09-30 22:59:23,093 basehttp "GET /dashboard/ HTTP/1.1" 200 13070
+WARNING 2025-09-30 22:59:30,605 log Not Found: /analytics_dashboard/
+WARNING 2025-09-30 22:59:30,606 basehttp "GET /analytics_dashboard/ HTTP/1.1" 404 5285
+INFO 2025-09-30 22:59:40,555 basehttp "GET /analytics/ HTTP/1.1" 200 22455
+INFO 2025-09-30 22:59:47,981 basehttp "GET /analytics/ HTTP/1.1" 200 22455
+INFO 2025-09-30 22:59:48,171 basehttp "GET /analytics/ HTTP/1.1" 200 22455
+INFO 2025-09-30 22:59:48,759 basehttp "GET /analytics/ HTTP/1.1" 200 22455
+INFO 2025-09-30 22:59:48,961 basehttp "GET /analytics/ HTTP/1.1" 200 22455
+INFO 2025-09-30 22:59:52,846 basehttp "GET /analytics/?date_from=&date_to= HTTP/1.1" 200 22455
+INFO 2025-09-30 22:59:59,767 basehttp "GET /analytics/?date_from=2025-09-30&date_to=2025-09-30 HTTP/1.1" 200 22448
+INFO 2025-09-30 23:00:16,319 basehttp "GET /analytics/?date_from=2024-10-30&date_to=2025-09-30 HTTP/1.1" 200 22532
+INFO 2025-09-30 23:03:27,070 basehttp "GET /analytics/?date_from=2024-10-30&date_to=2025-09-30 HTTP/1.1" 200 21166
+INFO 2025-09-30 23:03:54,228 basehttp "GET /vendors HTTP/1.1" 301 0
+INFO 2025-09-30 23:03:54,252 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-30 23:03:57,811 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-30 23:04:06,422 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-30 23:04:07,081 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-30 23:04:08,402 basehttp "GET /dashboard/ HTTP/1.1" 200 13070
+INFO 2025-09-30 23:04:09,984 basehttp "GET /dashboard/ HTTP/1.1" 200 13070
+INFO 2025-09-30 23:04:17,787 basehttp "GET /analytics/ HTTP/1.1" 200 21091
+INFO 2025-09-30 23:04:32,970 basehttp "GET /analytics/?date_from=2024-01-30&date_to= HTTP/1.1" 200 21091
+INFO 2025-09-30 23:04:36,600 basehttp "GET /analytics/?date_from=&date_to=2025-09-30 HTTP/1.1" 200 21091
+INFO 2025-09-30 23:04:53,582 basehttp "GET /analytics/?date_from=2024-01-30&date_to=2025-09-30 HTTP/1.1" 200 21166
+INFO 2025-09-30 23:05:11,369 basehttp "GET /hotels HTTP/1.1" 301 0
+INFO 2025-09-30 23:05:11,381 basehttp "GET /hotels/ HTTP/1.1" 200 9094
+INFO 2025-09-30 23:05:12,777 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-30 23:05:42,093 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-30 23:06:04,026 autoreload D:\projects\whatsapp-food-ordering-system-main\food_orderering_website\food\order\urls.py changed, reloading.
+INFO 2025-09-30 23:06:04,534 autoreload Watching for file changes with StatReloader
+INFO 2025-09-30 23:06:05,477 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-30 23:06:06,251 basehttp "GET /dashboard/ HTTP/1.1" 200 21091
+INFO 2025-09-30 23:12:17,243 autoreload D:\projects\whatsapp-food-ordering-system-main\food_orderering_website\food\order\views.py changed, reloading.
+INFO 2025-09-30 23:12:17,857 autoreload Watching for file changes with StatReloader
+INFO 2025-09-30 23:13:04,427 autoreload D:\projects\whatsapp-food-ordering-system-main\food_orderering_website\food\order\views.py changed, reloading.
+INFO 2025-09-30 23:13:04,932 autoreload Watching for file changes with StatReloader
+INFO 2025-09-30 23:13:46,036 autoreload Watching for file changes with StatReloader
+INFO 2025-09-30 23:13:48,595 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-30 23:13:50,204 basehttp "GET /dashboard/ HTTP/1.1" 200 21801
+INFO 2025-09-30 23:14:10,797 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-30 23:14:21,339 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-30 23:14:23,035 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-30 23:14:27,306 basehttp "GET /dashboard/ HTTP/1.1" 200 21801
+INFO 2025-09-30 23:14:53,841 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-30 23:15:00,886 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-30 23:15:01,638 basehttp "GET /hotels/ HTTP/1.1" 200 9094
+INFO 2025-09-30 23:15:02,583 basehttp "GET /dashboard/ HTTP/1.1" 200 21801
+INFO 2025-09-30 23:15:04,302 basehttp "GET /dashboard/ HTTP/1.1" 200 21801
+INFO 2025-09-30 23:15:05,060 basehttp "GET /dashboard/ HTTP/1.1" 200 21801
+INFO 2025-09-30 23:15:06,343 basehttp "GET /dashboard/ HTTP/1.1" 200 21801
+INFO 2025-09-30 23:15:07,240 basehttp "GET /dashboard/ HTTP/1.1" 200 21801
+INFO 2025-09-30 23:15:08,154 basehttp "GET /hotels/ HTTP/1.1" 200 9094
+INFO 2025-09-30 23:15:11,892 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-30 23:15:13,299 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-30 23:15:15,345 basehttp "GET /dashboard/ HTTP/1.1" 200 21801
+INFO 2025-09-30 23:15:30,698 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-30 23:15:37,582 basehttp "GET /order_history/ HTTP/1.1" 200 14694
