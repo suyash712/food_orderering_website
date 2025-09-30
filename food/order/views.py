@@ -763,3 +763,35 @@ def analytics_dashboard(request):
     }
     
     return render(request, 'order/analytics_dashboard.html', context)        
+
+@require_POST
+def send_single_order(request, order_id):
+    """Send a single order to its vendor's central kitchen WhatsApp number and mark as sent."""
+    try:
+        order = get_object_or_404(Order, order_id=order_id)
+        if order.batch_sent:
+            return JsonResponse({'success': True, 'already': True, 'message': 'Order already sent.'})
+
+        vendor = order.vendor
+        kitchen_number = vendor.central_kitchen_number
+        if not kitchen_number:
+            return JsonResponse({'success': False, 'message': 'Vendor has no kitchen number.'}, status=400)
+
+        items = [{'name': it.food_item.name, 'quantity': it.quantity} for it in order.items.all()]
+        order_details = {
+            'delivery_date': order.delivery_date.strftime('%Y-%m-%d'),
+            'items': items
+        }
+
+        twilio = TwilioService()
+        ok = twilio.forward_to_central_kitchen(kitchen_number, vendor.name, str(order.order_id), order_details)
+        if not ok:
+            return JsonResponse({'success': False, 'message': 'Failed to send via WhatsApp.'}, status=500)
+
+        order.batch_sent = True
+        order.save(update_fields=['batch_sent'])
+        return JsonResponse({'success': True, 'message': 'Order sent successfully.'})
+    except Exception as e:
+        logger = logging.getLogger(__name__)
+        logger.error(f"Error in send_single_order: {e}")
+        return JsonResponse({'success': False, 'message': str(e)}, status=500)

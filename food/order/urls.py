@@ -29,4 +29,5 @@ urlpatterns = [
       path('get-hotels-for-item/<int:item_id>/', views.get_hotels_for_item, name='get_hotels_for_item'),
 
        path('dashboard/', views.analytics_dashboard, name='analytics_dashboard'),
+       path('send-order/<uuid:order_id>/', views.send_single_order, name='send_single_order'),
 ]

@@ -2409,3 +2409,143 @@ INFO 2025-09-30 23:15:13,299 basehttp "GET /order_history/ HTTP/1.1" 200 14694
 INFO 2025-09-30 23:15:15,345 basehttp "GET /dashboard/ HTTP/1.1" 200 21801
 INFO 2025-09-30 23:15:30,698 basehttp "GET /order_history/ HTTP/1.1" 200 14694
 INFO 2025-09-30 23:15:37,582 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-30 23:31:10,161 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-30 23:39:43,883 autoreload D:\projects\whatsapp-food-ordering-system-main\food_orderering_website\food\order\views.py changed, reloading.
+INFO 2025-09-30 23:39:44,384 autoreload Watching for file changes with StatReloader
+INFO 2025-09-30 23:40:16,585 autoreload D:\projects\whatsapp-food-ordering-system-main\food_orderering_website\food\order\views.py changed, reloading.
+INFO 2025-09-30 23:40:17,038 autoreload Watching for file changes with StatReloader
+INFO 2025-09-30 23:40:23,219 autoreload D:\projects\whatsapp-food-ordering-system-main\food_orderering_website\food\order\views.py changed, reloading.
+INFO 2025-09-30 23:40:23,641 autoreload Watching for file changes with StatReloader
+INFO 2025-09-30 23:40:53,874 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-30 23:40:55,104 basehttp "GET /order_history/ HTTP/1.1" 200 6616
+INFO 2025-09-30 23:40:56,556 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-30 23:40:57,325 basehttp "GET /order_history/ HTTP/1.1" 200 6616
+INFO 2025-09-30 23:41:01,935 basehttp "GET /order_history/ HTTP/1.1" 200 6616
+INFO 2025-09-30 23:41:05,837 basehttp "GET /hotels/ HTTP/1.1" 200 9094
+INFO 2025-09-30 23:41:06,250 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-30 23:41:07,103 basehttp "GET /order_history/ HTTP/1.1" 200 6616
+INFO 2025-09-30 23:41:08,079 basehttp "GET /vendors/ HTTP/1.1" 200 10943
+INFO 2025-09-30 23:41:09,220 basehttp "GET /order_history/ HTTP/1.1" 200 6616
+INFO 2025-09-30 23:41:10,097 basehttp "GET /order_history/ HTTP/1.1" 200 6616
+INFO 2025-09-30 23:41:10,331 basehttp "GET /order_history/ HTTP/1.1" 200 6616
+INFO 2025-09-30 23:41:43,048 autoreload D:\projects\whatsapp-food-ordering-system-main\food_orderering_website\food\order\views.py changed, reloading.
+INFO 2025-09-30 23:41:43,522 autoreload Watching for file changes with StatReloader
+INFO 2025-09-30 23:41:47,427 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-30 23:41:48,801 basehttp "GET /order_history/ HTTP/1.1" 200 14694
+INFO 2025-09-30 23:43:30,282 basehttp "GET /order_history/ HTTP/1.1" 200 18346
+INFO 2025-09-30 23:46:45,582 autoreload D:\projects\whatsapp-food-ordering-system-main\food_orderering_website\food\order\urls.py changed, reloading.
+INFO 2025-09-30 23:46:46,340 autoreload Watching for file changes with StatReloader
+INFO 2025-09-30 23:46:59,571 autoreload D:\projects\whatsapp-food-ordering-system-main\food_orderering_website\food\order\views.py changed, reloading.
+INFO 2025-09-30 23:47:00,835 autoreload Watching for file changes with StatReloader
+INFO 2025-09-30 23:48:06,768 autoreload D:\projects\whatsapp-food-ordering-system-main\food_orderering_website\food\order\urls.py changed, reloading.
+INFO 2025-09-30 23:48:07,710 autoreload Watching for file changes with StatReloader
+INFO 2025-09-30 23:48:18,710 basehttp "GET / HTTP/1.1" 200 5184
+INFO 2025-09-30 23:48:20,362 basehttp "GET /order_history/ HTTP/1.1" 200 19789
+INFO 2025-09-30 23:48:22,032 __init__ -- BEGIN Twilio API Request --
+INFO 2025-09-30 23:48:22,032 __init__ POST Request: https://api.twilio.com/2010-04-01/Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json
+INFO 2025-09-30 23:48:22,032 __init__ Headers:
+INFO 2025-09-30 23:48:22,032 __init__ User-Agent : twilio-python/8.5.0 (Windows AMD64) Python/3.10.10
+INFO 2025-09-30 23:48:22,032 __init__ X-Twilio-Client : python-8.5.0
+INFO 2025-09-30 23:48:22,032 __init__ Accept-Charset : utf-8
+INFO 2025-09-30 23:48:22,032 __init__ Content-Type : application/x-www-form-urlencoded
+INFO 2025-09-30 23:48:22,032 __init__ Accept : application/json
+INFO 2025-09-30 23:48:22,032 __init__ -- END Twilio API Request --
+INFO 2025-09-30 23:48:22,442 __init__ Response Status Code: 401
+INFO 2025-09-30 23:48:22,445 __init__ Response Headers: {'Content-Type': 'application/json', 'Content-Length': '107', 'Connection': 'keep-alive', 'Date': 'Tue, 30 Sep 2025 18:18:22 GMT', 'X-Twilio-Error-Code': '20003', 'Twilio-Request-Id': 'RQf44d1b991ca604a870e75e17e0da3241', 'Twilio-Request-Duration': '0.017', 'X-Home-Region': 'us1', 'X-API-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'WWW-Authenticate': 'Basic realm="Twilio API"', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 8b2b31f8ea3cdf0aa3c6a8cd3f4e5bc4.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'BOM78-P5', 'X-Amz-Cf-Id': 'FFkbEjYw6sjWR0fG-18UnsW7jGC0kH27YFTeFcRra2XiQNSVtLj9ag==', 'X-Powered-By': 'AT-5000', 'X-Shenanigans': 'none', 'Vary': 'Origin'}
+ERROR 2025-09-30 23:48:22,446 twilio_service Error forwarding to kitchen: 
+[31m[49mHTTP Error[0m [37m[49mYour request was:[0m
+
+[36m[49mPOST /Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json[0m
+
+[37m[49mTwilio returned the following information:[0m
+
+[34m[49mUnable to create record: Authenticate[0m
+
+[37m[49mMore information may be available here:[0m
+
+[34m[49mhttps://www.twilio.com/docs/errors/20003[0m
+
+
+ERROR 2025-09-30 23:48:22,450 log Internal Server Error: /send-order/d4a1ca17-2dec-4f56-8503-af9017088537/
+ERROR 2025-09-30 23:48:22,451 basehttp "POST /send-order/d4a1ca17-2dec-4f56-8503-af9017088537/ HTTP/1.1" 500 61
+INFO 2025-09-30 23:48:26,889 __init__ -- BEGIN Twilio API Request --
+INFO 2025-09-30 23:48:26,890 __init__ POST Request: https://api.twilio.com/2010-04-01/Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json
+INFO 2025-09-30 23:48:26,890 __init__ Headers:
+INFO 2025-09-30 23:48:26,891 __init__ User-Agent : twilio-python/8.5.0 (Windows AMD64) Python/3.10.10
+INFO 2025-09-30 23:48:26,892 __init__ X-Twilio-Client : python-8.5.0
+INFO 2025-09-30 23:48:26,892 __init__ Accept-Charset : utf-8
+INFO 2025-09-30 23:48:26,892 __init__ Content-Type : application/x-www-form-urlencoded
+INFO 2025-09-30 23:48:26,893 __init__ Accept : application/json
+INFO 2025-09-30 23:48:26,893 __init__ -- END Twilio API Request --
+INFO 2025-09-30 23:48:27,217 __init__ Response Status Code: 401
+INFO 2025-09-30 23:48:27,217 __init__ Response Headers: {'Content-Type': 'application/json', 'Content-Length': '107', 'Connection': 'keep-alive', 'Date': 'Tue, 30 Sep 2025 18:18:27 GMT', 'X-Twilio-Error-Code': '20003', 'Twilio-Request-Id': 'RQ6f1d55d610a21d70a023b1b6386f41d1', 'Twilio-Request-Duration': '0.009', 'X-Home-Region': 'us1', 'X-API-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'WWW-Authenticate': 'Basic realm="Twilio API"', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 55c998bf476c1eed8349d44de74f848a.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'BOM78-P5', 'X-Amz-Cf-Id': 'S0TzQAyOPZKjjYd5nTR_kXxqAIPxvMRPEDGjp9sttzVVsWzuevyWqg==', 'X-Powered-By': 'AT-5000', 'X-Shenanigans': 'none', 'Vary': 'Origin'}
+ERROR 2025-09-30 23:48:27,217 twilio_service Error forwarding to kitchen: 
+[31m[49mHTTP Error[0m [37m[49mYour request was:[0m
+
+[36m[49mPOST /Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json[0m
+
+[37m[49mTwilio returned the following information:[0m
+
+[34m[49mUnable to create record: Authenticate[0m
+
+[37m[49mMore information may be available here:[0m
+
+[34m[49mhttps://www.twilio.com/docs/errors/20003[0m
+
+
+ERROR 2025-09-30 23:48:27,218 log Internal Server Error: /send-order/d4a1ca17-2dec-4f56-8503-af9017088537/
+ERROR 2025-09-30 23:48:27,222 basehttp "POST /send-order/d4a1ca17-2dec-4f56-8503-af9017088537/ HTTP/1.1" 500 61
+INFO 2025-09-30 23:48:29,519 __init__ -- BEGIN Twilio API Request --
+INFO 2025-09-30 23:48:29,520 __init__ POST Request: https://api.twilio.com/2010-04-01/Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json
+INFO 2025-09-30 23:48:29,520 __init__ Headers:
+INFO 2025-09-30 23:48:29,520 __init__ User-Agent : twilio-python/8.5.0 (Windows AMD64) Python/3.10.10
+INFO 2025-09-30 23:48:29,521 __init__ X-Twilio-Client : python-8.5.0
+INFO 2025-09-30 23:48:29,521 __init__ Accept-Charset : utf-8
+INFO 2025-09-30 23:48:29,521 __init__ Content-Type : application/x-www-form-urlencoded
+INFO 2025-09-30 23:48:29,521 __init__ Accept : application/json
+INFO 2025-09-30 23:48:29,522 __init__ -- END Twilio API Request --
+INFO 2025-09-30 23:48:29,903 __init__ Response Status Code: 401
+INFO 2025-09-30 23:48:29,903 __init__ Response Headers: {'Content-Type': 'application/json', 'Content-Length': '107', 'Connection': 'keep-alive', 'Date': 'Tue, 30 Sep 2025 18:18:30 GMT', 'X-Twilio-Error-Code': '20003', 'Twilio-Request-Id': 'RQ8e8374159739f7fe509a10ce3f36e8e5', 'Twilio-Request-Duration': '0.007', 'X-Home-Region': 'us1', 'X-API-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'WWW-Authenticate': 'Basic realm="Twilio API"', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 1ce7d0f67780ff9e4b4a3aaf3348e99c.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'BOM78-P5', 'X-Amz-Cf-Id': 'Op-rP_KuD3weR6T1W8J6rGQ6doHl_r5ZzJ49rr_x9fLNhdG5LxfGbw==', 'X-Powered-By': 'AT-5000', 'X-Shenanigans': 'none', 'Vary': 'Origin'}
+ERROR 2025-09-30 23:48:29,903 twilio_service Error forwarding to kitchen: 
+[31m[49mHTTP Error[0m [37m[49mYour request was:[0m
+
+[36m[49mPOST /Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json[0m
+
+[37m[49mTwilio returned the following information:[0m
+
+[34m[49mUnable to create record: Authenticate[0m
+
+[37m[49mMore information may be available here:[0m
+
+[34m[49mhttps://www.twilio.com/docs/errors/20003[0m
+
+
+ERROR 2025-09-30 23:48:29,904 log Internal Server Error: /send-order/d4a1ca17-2dec-4f56-8503-af9017088537/
+ERROR 2025-09-30 23:48:29,906 basehttp "POST /send-order/d4a1ca17-2dec-4f56-8503-af9017088537/ HTTP/1.1" 500 61
+INFO 2025-09-30 23:51:24,373 __init__ -- BEGIN Twilio API Request --
+INFO 2025-09-30 23:51:24,393 __init__ POST Request: https://api.twilio.com/2010-04-01/Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json
+INFO 2025-09-30 23:51:24,425 __init__ Headers:
+INFO 2025-09-30 23:51:24,460 __init__ User-Agent : twilio-python/8.5.0 (Windows AMD64) Python/3.10.10
+INFO 2025-09-30 23:51:24,495 __init__ X-Twilio-Client : python-8.5.0
+INFO 2025-09-30 23:51:24,512 __init__ Accept-Charset : utf-8
+INFO 2025-09-30 23:51:24,512 __init__ Content-Type : application/x-www-form-urlencoded
+INFO 2025-09-30 23:51:24,513 __init__ Accept : application/json
+INFO 2025-09-30 23:51:24,514 __init__ -- END Twilio API Request --
+INFO 2025-09-30 23:51:24,904 __init__ Response Status Code: 401
+INFO 2025-09-30 23:51:24,904 __init__ Response Headers: {'Content-Type': 'application/json', 'Content-Length': '107', 'Connection': 'keep-alive', 'Date': 'Tue, 30 Sep 2025 18:21:25 GMT', 'X-Twilio-Error-Code': '20003', 'Twilio-Request-Id': 'RQ9889d4345d0ef826a1a9a7dfb98b17a4', 'Twilio-Request-Duration': '0.006', 'X-Home-Region': 'us1', 'X-API-Domain': 'api.twilio.com', 'Strict-Transport-Security': 'max-age=31536000', 'WWW-Authenticate': 'Basic realm="Twilio API"', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 40459db2072186c90a4a2b4ca9cafa56.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'BOM78-P5', 'X-Amz-Cf-Id': 'Rkz7OY0UkI8T0mITisJ0kMvp6b3ZHS96NE4m9IPtU-9nhl5AyZzfnw==', 'X-Powered-By': 'AT-5000', 'X-Shenanigans': 'none', 'Vary': 'Origin'}
+ERROR 2025-09-30 23:51:24,905 twilio_service Error forwarding to kitchen: 
+[31m[49mHTTP Error[0m [37m[49mYour request was:[0m
+
+[36m[49mPOST /Accounts/AC9769d15580b85278a767d2edf3a4166c/Messages.json[0m
+
+[37m[49mTwilio returned the following information:[0m
+
+[34m[49mUnable to create record: Authenticate[0m
+
+[37m[49mMore information may be available here:[0m
+
+[34m[49mhttps://www.twilio.com/docs/errors/20003[0m
+
+
+ERROR 2025-09-30 23:51:24,905 log Internal Server Error: /send-order/d4a1ca17-2dec-4f56-8503-af9017088537/
+ERROR 2025-09-30 23:51:24,905 basehttp "POST /send-order/d4a1ca17-2dec-4f56-8503-af9017088537/ HTTP/1.1" 500 61
